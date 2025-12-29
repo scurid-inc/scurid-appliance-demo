@@ -1,0 +1,20 @@
+#!/bin/sh
+
+domain=("scurid.com" "scurid.cloud")
+email_domain="$(git config user.email | awk -F'@' '{print $2}')"
+MATCH_FOUND=0
+for allowed_domain in "${domain[@]}"; do
+  if [ "$email_domain" = "$allowed_domain" ]; then
+    MATCH_FOUND=1
+    break
+  fi
+done
+
+if [ "$MATCH_FOUND" -eq 1 ]; then
+  echo "Success: Your email domain ($email_domain) is a company domain. Proceeding with commit."
+  exit 0
+else
+  echo "Error: You are using a NON-Company domain as your email ($email_domain)."
+  echo "This commit will not be recorded. Please change your git user.email and then commit again."
+  exit 1
+fi
