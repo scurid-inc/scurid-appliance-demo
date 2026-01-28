@@ -11,63 +11,143 @@
 /* eslint-disable */
 // @ts-nocheck
 
-var jspb = require('google-protobuf');
+var jspb = require("google-protobuf");
 var goog = jspb;
-var global = (function() {
-  if (this) { return this; }
-  if (typeof window !== 'undefined') { return window; }
-  if (typeof global !== 'undefined') { return global; }
-  if (typeof self !== 'undefined') { return self; }
-  return Function('return this')();
-}.call(null));
+var global = function () {
+  if (this) {
+    return this;
+  }
+  if (typeof window !== "undefined") {
+    return window;
+  }
+  if (typeof global !== "undefined") {
+    return global;
+  }
+  if (typeof self !== "undefined") {
+    return self;
+  }
+  return Function("return this")();
+}.call(null);
 
-goog.exportSymbol('proto.edgeagentapis.v1.AES128Key', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.ArtifactHash', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.BiometricAuthReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.BiometricAuthRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.CreateDeviceIdentityReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.CreateDeviceIdentityRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.DeleteDeviceIdentityReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.DeleteDeviceIdentityRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.DeviceUsers', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.DownloadFilesReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.DownloadFilesRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.ECDSAPubKey512', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.Empty', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.FileInfo', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.GetDeviceIdentityReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.GetDeviceIdentityRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.GetDeviceUsersReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.GetDeviceUsersRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.GetOnboardingPackageReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.GetOnboardingPackageRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.GetTokenReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.GetTokenRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.InfluxData', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.IsAuthorisedReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.IsAuthorisedRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.RegisterDeviceIdentityReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.RegisterDeviceIdentityRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.SendDeviceDataReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.SendDeviceDataRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.SignWithIdentityReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.SignWithIdentityRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.UploadFilesReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.UploadFilesReq.DataCase', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.UploadFilesRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.Value', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.Value.ValueCase', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.VerifySignatureReq', null, global);
-goog.exportSymbol('proto.edgeagentapis.v1.VerifySignatureRes', null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.AES128Key", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.ArtifactHash", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.BiometricAuthReq", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.BiometricAuthRes", null, global);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.CreateDeviceIdentityReq",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.CreateDeviceIdentityRes",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.DeleteDeviceIdentityReq",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.DeleteDeviceIdentityRes",
+  null,
+  global
+);
+goog.exportSymbol("proto.edgeagentapis.v1.DeviceUsers", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.DownloadFilesReq", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.DownloadFilesRes", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.ECDSAPubKey512", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.Empty", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.FileInfo", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.GetDeviceIdentityReq", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.GetDeviceIdentityRes", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.GetDeviceUsersReq", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.GetDeviceUsersRes", null, global);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.GetOnboardingPackageReq",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.GetOnboardingPackageRes",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes",
+  null,
+  global
+);
+goog.exportSymbol("proto.edgeagentapis.v1.GetTokenReq", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.GetTokenRes", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.InfluxData", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.IsAuthorisedReq", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.IsAuthorisedRes", null, global);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.RegisterDeviceIdentityReq",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.RegisterDeviceIdentityRes",
+  null,
+  global
+);
+goog.exportSymbol("proto.edgeagentapis.v1.SendDeviceDataReq", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.SendDeviceDataRes", null, global);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes",
+  null,
+  global
+);
+goog.exportSymbol("proto.edgeagentapis.v1.SignWithIdentityReq", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.SignWithIdentityRes", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.UploadFilesReq", null, global);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.UploadFilesReq.DataCase",
+  null,
+  global
+);
+goog.exportSymbol("proto.edgeagentapis.v1.UploadFilesRes", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.Value", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.Value.ValueCase", null, global);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq",
+  null,
+  global
+);
+goog.exportSymbol(
+  "proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes",
+  null,
+  global
+);
+goog.exportSymbol("proto.edgeagentapis.v1.VerifySignatureReq", null, global);
+goog.exportSymbol("proto.edgeagentapis.v1.VerifySignatureRes", null, global);
 /**
  * Generated by JsPbCodeGenerator.
  * @param {Array=} opt_data Optional initial data array, typically from a
@@ -78,7 +158,7 @@ goog.exportSymbol('proto.edgeagentapis.v1.VerifySignatureRes', null, global);
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.GetDeviceUsersReq = function(opt_data) {
+proto.edgeagentapis.v1.GetDeviceUsersReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.GetDeviceUsersReq, jspb.Message);
@@ -87,7 +167,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.GetDeviceUsersReq.displayName = 'proto.edgeagentapis.v1.GetDeviceUsersReq';
+  proto.edgeagentapis.v1.GetDeviceUsersReq.displayName =
+    "proto.edgeagentapis.v1.GetDeviceUsersReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -99,8 +180,15 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.GetDeviceUsersRes = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, proto.edgeagentapis.v1.GetDeviceUsersRes.repeatedFields_, null);
+proto.edgeagentapis.v1.GetDeviceUsersRes = function (opt_data) {
+  jspb.Message.initialize(
+    this,
+    opt_data,
+    0,
+    -1,
+    proto.edgeagentapis.v1.GetDeviceUsersRes.repeatedFields_,
+    null
+  );
 };
 goog.inherits(proto.edgeagentapis.v1.GetDeviceUsersRes, jspb.Message);
 if (goog.DEBUG && !COMPILED) {
@@ -108,7 +196,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.GetDeviceUsersRes.displayName = 'proto.edgeagentapis.v1.GetDeviceUsersRes';
+  proto.edgeagentapis.v1.GetDeviceUsersRes.displayName =
+    "proto.edgeagentapis.v1.GetDeviceUsersRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -120,7 +209,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.DeviceUsers = function(opt_data) {
+proto.edgeagentapis.v1.DeviceUsers = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.DeviceUsers, jspb.Message);
@@ -129,7 +218,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.DeviceUsers.displayName = 'proto.edgeagentapis.v1.DeviceUsers';
+  proto.edgeagentapis.v1.DeviceUsers.displayName =
+    "proto.edgeagentapis.v1.DeviceUsers";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -141,7 +231,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.Empty = function(opt_data) {
+proto.edgeagentapis.v1.Empty = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.Empty, jspb.Message);
@@ -150,7 +240,7 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.Empty.displayName = 'proto.edgeagentapis.v1.Empty';
+  proto.edgeagentapis.v1.Empty.displayName = "proto.edgeagentapis.v1.Empty";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -162,7 +252,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.BiometricAuthReq = function(opt_data) {
+proto.edgeagentapis.v1.BiometricAuthReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.BiometricAuthReq, jspb.Message);
@@ -171,7 +261,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.BiometricAuthReq.displayName = 'proto.edgeagentapis.v1.BiometricAuthReq';
+  proto.edgeagentapis.v1.BiometricAuthReq.displayName =
+    "proto.edgeagentapis.v1.BiometricAuthReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -183,7 +274,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.BiometricAuthRes = function(opt_data) {
+proto.edgeagentapis.v1.BiometricAuthRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.BiometricAuthRes, jspb.Message);
@@ -192,7 +283,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.BiometricAuthRes.displayName = 'proto.edgeagentapis.v1.BiometricAuthRes';
+  proto.edgeagentapis.v1.BiometricAuthRes.displayName =
+    "proto.edgeagentapis.v1.BiometricAuthRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -204,16 +296,27 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.repeatedFields_, null);
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq = function (opt_data) {
+  jspb.Message.initialize(
+    this,
+    opt_data,
+    0,
+    -1,
+    proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.repeatedFields_,
+    null
+  );
 };
-goog.inherits(proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq, jspb.Message);
+goog.inherits(
+  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq,
+  jspb.Message
+);
 if (goog.DEBUG && !COMPILED) {
   /**
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.displayName = 'proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq';
+  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.displayName =
+    "proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -225,16 +328,20 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes = function(opt_data) {
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
-goog.inherits(proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes, jspb.Message);
+goog.inherits(
+  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes,
+  jspb.Message
+);
 if (goog.DEBUG && !COMPILED) {
   /**
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.displayName = 'proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes';
+  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.displayName =
+    "proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -246,7 +353,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.GetOnboardingPackageReq = function(opt_data) {
+proto.edgeagentapis.v1.GetOnboardingPackageReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.GetOnboardingPackageReq, jspb.Message);
@@ -255,7 +362,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.GetOnboardingPackageReq.displayName = 'proto.edgeagentapis.v1.GetOnboardingPackageReq';
+  proto.edgeagentapis.v1.GetOnboardingPackageReq.displayName =
+    "proto.edgeagentapis.v1.GetOnboardingPackageReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -267,7 +375,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.GetOnboardingPackageRes = function(opt_data) {
+proto.edgeagentapis.v1.GetOnboardingPackageRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.GetOnboardingPackageRes, jspb.Message);
@@ -276,7 +384,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.GetOnboardingPackageRes.displayName = 'proto.edgeagentapis.v1.GetOnboardingPackageRes';
+  proto.edgeagentapis.v1.GetOnboardingPackageRes.displayName =
+    "proto.edgeagentapis.v1.GetOnboardingPackageRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -288,7 +397,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.GetTokenReq = function(opt_data) {
+proto.edgeagentapis.v1.GetTokenReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.GetTokenReq, jspb.Message);
@@ -297,7 +406,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.GetTokenReq.displayName = 'proto.edgeagentapis.v1.GetTokenReq';
+  proto.edgeagentapis.v1.GetTokenReq.displayName =
+    "proto.edgeagentapis.v1.GetTokenReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -309,7 +419,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.GetTokenRes = function(opt_data) {
+proto.edgeagentapis.v1.GetTokenRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.GetTokenRes, jspb.Message);
@@ -318,7 +428,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.GetTokenRes.displayName = 'proto.edgeagentapis.v1.GetTokenRes';
+  proto.edgeagentapis.v1.GetTokenRes.displayName =
+    "proto.edgeagentapis.v1.GetTokenRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -330,7 +441,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.VerifySignatureReq = function(opt_data) {
+proto.edgeagentapis.v1.VerifySignatureReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.VerifySignatureReq, jspb.Message);
@@ -339,7 +450,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.VerifySignatureReq.displayName = 'proto.edgeagentapis.v1.VerifySignatureReq';
+  proto.edgeagentapis.v1.VerifySignatureReq.displayName =
+    "proto.edgeagentapis.v1.VerifySignatureReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -351,7 +463,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.VerifySignatureRes = function(opt_data) {
+proto.edgeagentapis.v1.VerifySignatureRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.VerifySignatureRes, jspb.Message);
@@ -360,7 +472,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.VerifySignatureRes.displayName = 'proto.edgeagentapis.v1.VerifySignatureRes';
+  proto.edgeagentapis.v1.VerifySignatureRes.displayName =
+    "proto.edgeagentapis.v1.VerifySignatureRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -372,7 +485,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.SignWithIdentityReq = function(opt_data) {
+proto.edgeagentapis.v1.SignWithIdentityReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.SignWithIdentityReq, jspb.Message);
@@ -381,7 +494,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.SignWithIdentityReq.displayName = 'proto.edgeagentapis.v1.SignWithIdentityReq';
+  proto.edgeagentapis.v1.SignWithIdentityReq.displayName =
+    "proto.edgeagentapis.v1.SignWithIdentityReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -393,7 +507,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.SignWithIdentityRes = function(opt_data) {
+proto.edgeagentapis.v1.SignWithIdentityRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.SignWithIdentityRes, jspb.Message);
@@ -402,7 +516,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.SignWithIdentityRes.displayName = 'proto.edgeagentapis.v1.SignWithIdentityRes';
+  proto.edgeagentapis.v1.SignWithIdentityRes.displayName =
+    "proto.edgeagentapis.v1.SignWithIdentityRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -414,16 +529,20 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq = function(opt_data) {
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
-goog.inherits(proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq, jspb.Message);
+goog.inherits(
+  proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq,
+  jspb.Message
+);
 if (goog.DEBUG && !COMPILED) {
   /**
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.displayName = 'proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq';
+  proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.displayName =
+    "proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -435,16 +554,20 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes = function(opt_data) {
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
-goog.inherits(proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes, jspb.Message);
+goog.inherits(
+  proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes,
+  jspb.Message
+);
 if (goog.DEBUG && !COMPILED) {
   /**
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.displayName = 'proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes';
+  proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.displayName =
+    "proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -456,16 +579,20 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq = function(opt_data) {
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
-goog.inherits(proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq, jspb.Message);
+goog.inherits(
+  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq,
+  jspb.Message
+);
 if (goog.DEBUG && !COMPILED) {
   /**
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.displayName = 'proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq';
+  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.displayName =
+    "proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -477,16 +604,20 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes = function(opt_data) {
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
-goog.inherits(proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes, jspb.Message);
+goog.inherits(
+  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes,
+  jspb.Message
+);
 if (goog.DEBUG && !COMPILED) {
   /**
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.displayName = 'proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes';
+  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.displayName =
+    "proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -498,7 +629,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityReq = function(opt_data) {
+proto.edgeagentapis.v1.CreateDeviceIdentityReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.CreateDeviceIdentityReq, jspb.Message);
@@ -507,7 +638,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.CreateDeviceIdentityReq.displayName = 'proto.edgeagentapis.v1.CreateDeviceIdentityReq';
+  proto.edgeagentapis.v1.CreateDeviceIdentityReq.displayName =
+    "proto.edgeagentapis.v1.CreateDeviceIdentityReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -519,7 +651,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityRes = function(opt_data) {
+proto.edgeagentapis.v1.CreateDeviceIdentityRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.CreateDeviceIdentityRes, jspb.Message);
@@ -528,7 +660,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.CreateDeviceIdentityRes.displayName = 'proto.edgeagentapis.v1.CreateDeviceIdentityRes';
+  proto.edgeagentapis.v1.CreateDeviceIdentityRes.displayName =
+    "proto.edgeagentapis.v1.CreateDeviceIdentityRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -540,7 +673,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityReq = function(opt_data) {
+proto.edgeagentapis.v1.DeleteDeviceIdentityReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.DeleteDeviceIdentityReq, jspb.Message);
@@ -549,7 +682,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.DeleteDeviceIdentityReq.displayName = 'proto.edgeagentapis.v1.DeleteDeviceIdentityReq';
+  proto.edgeagentapis.v1.DeleteDeviceIdentityReq.displayName =
+    "proto.edgeagentapis.v1.DeleteDeviceIdentityReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -561,7 +695,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityRes = function(opt_data) {
+proto.edgeagentapis.v1.DeleteDeviceIdentityRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.DeleteDeviceIdentityRes, jspb.Message);
@@ -570,7 +704,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.DeleteDeviceIdentityRes.displayName = 'proto.edgeagentapis.v1.DeleteDeviceIdentityRes';
+  proto.edgeagentapis.v1.DeleteDeviceIdentityRes.displayName =
+    "proto.edgeagentapis.v1.DeleteDeviceIdentityRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -582,7 +717,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.GetDeviceIdentityReq = function(opt_data) {
+proto.edgeagentapis.v1.GetDeviceIdentityReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.GetDeviceIdentityReq, jspb.Message);
@@ -591,7 +726,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.GetDeviceIdentityReq.displayName = 'proto.edgeagentapis.v1.GetDeviceIdentityReq';
+  proto.edgeagentapis.v1.GetDeviceIdentityReq.displayName =
+    "proto.edgeagentapis.v1.GetDeviceIdentityReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -603,7 +739,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.GetDeviceIdentityRes = function(opt_data) {
+proto.edgeagentapis.v1.GetDeviceIdentityRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.GetDeviceIdentityRes, jspb.Message);
@@ -612,7 +748,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.GetDeviceIdentityRes.displayName = 'proto.edgeagentapis.v1.GetDeviceIdentityRes';
+  proto.edgeagentapis.v1.GetDeviceIdentityRes.displayName =
+    "proto.edgeagentapis.v1.GetDeviceIdentityRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -624,16 +761,20 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes = function(opt_data) {
+proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
-goog.inherits(proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes, jspb.Message);
+goog.inherits(
+  proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes,
+  jspb.Message
+);
 if (goog.DEBUG && !COMPILED) {
   /**
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.displayName = 'proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes';
+  proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.displayName =
+    "proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -645,7 +786,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq = function(opt_data) {
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.RegisterDeviceIdentityReq, jspb.Message);
@@ -654,7 +795,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.RegisterDeviceIdentityReq.displayName = 'proto.edgeagentapis.v1.RegisterDeviceIdentityReq';
+  proto.edgeagentapis.v1.RegisterDeviceIdentityReq.displayName =
+    "proto.edgeagentapis.v1.RegisterDeviceIdentityReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -666,7 +808,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityRes = function(opt_data) {
+proto.edgeagentapis.v1.RegisterDeviceIdentityRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.RegisterDeviceIdentityRes, jspb.Message);
@@ -675,7 +817,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.RegisterDeviceIdentityRes.displayName = 'proto.edgeagentapis.v1.RegisterDeviceIdentityRes';
+  proto.edgeagentapis.v1.RegisterDeviceIdentityRes.displayName =
+    "proto.edgeagentapis.v1.RegisterDeviceIdentityRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -687,7 +830,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.ArtifactHash = function(opt_data) {
+proto.edgeagentapis.v1.ArtifactHash = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.ArtifactHash, jspb.Message);
@@ -696,7 +839,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.ArtifactHash.displayName = 'proto.edgeagentapis.v1.ArtifactHash';
+  proto.edgeagentapis.v1.ArtifactHash.displayName =
+    "proto.edgeagentapis.v1.ArtifactHash";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -708,8 +852,15 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.DownloadFilesReq = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, proto.edgeagentapis.v1.DownloadFilesReq.repeatedFields_, null);
+proto.edgeagentapis.v1.DownloadFilesReq = function (opt_data) {
+  jspb.Message.initialize(
+    this,
+    opt_data,
+    0,
+    -1,
+    proto.edgeagentapis.v1.DownloadFilesReq.repeatedFields_,
+    null
+  );
 };
 goog.inherits(proto.edgeagentapis.v1.DownloadFilesReq, jspb.Message);
 if (goog.DEBUG && !COMPILED) {
@@ -717,7 +868,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.DownloadFilesReq.displayName = 'proto.edgeagentapis.v1.DownloadFilesReq';
+  proto.edgeagentapis.v1.DownloadFilesReq.displayName =
+    "proto.edgeagentapis.v1.DownloadFilesReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -729,7 +881,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.DownloadFilesRes = function(opt_data) {
+proto.edgeagentapis.v1.DownloadFilesRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.DownloadFilesRes, jspb.Message);
@@ -738,7 +890,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.DownloadFilesRes.displayName = 'proto.edgeagentapis.v1.DownloadFilesRes';
+  proto.edgeagentapis.v1.DownloadFilesRes.displayName =
+    "proto.edgeagentapis.v1.DownloadFilesRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -750,7 +903,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.SendDeviceDataReq = function(opt_data) {
+proto.edgeagentapis.v1.SendDeviceDataReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.SendDeviceDataReq, jspb.Message);
@@ -759,7 +912,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.SendDeviceDataReq.displayName = 'proto.edgeagentapis.v1.SendDeviceDataReq';
+  proto.edgeagentapis.v1.SendDeviceDataReq.displayName =
+    "proto.edgeagentapis.v1.SendDeviceDataReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -771,7 +925,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.SendDeviceDataRes = function(opt_data) {
+proto.edgeagentapis.v1.SendDeviceDataRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.SendDeviceDataRes, jspb.Message);
@@ -780,7 +934,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.SendDeviceDataRes.displayName = 'proto.edgeagentapis.v1.SendDeviceDataRes';
+  proto.edgeagentapis.v1.SendDeviceDataRes.displayName =
+    "proto.edgeagentapis.v1.SendDeviceDataRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -792,8 +947,15 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.UploadFilesReq = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, null, proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_);
+proto.edgeagentapis.v1.UploadFilesReq = function (opt_data) {
+  jspb.Message.initialize(
+    this,
+    opt_data,
+    0,
+    -1,
+    null,
+    proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_
+  );
 };
 goog.inherits(proto.edgeagentapis.v1.UploadFilesReq, jspb.Message);
 if (goog.DEBUG && !COMPILED) {
@@ -801,7 +963,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.UploadFilesReq.displayName = 'proto.edgeagentapis.v1.UploadFilesReq';
+  proto.edgeagentapis.v1.UploadFilesReq.displayName =
+    "proto.edgeagentapis.v1.UploadFilesReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -813,7 +976,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.FileInfo = function(opt_data) {
+proto.edgeagentapis.v1.FileInfo = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.FileInfo, jspb.Message);
@@ -822,7 +985,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.FileInfo.displayName = 'proto.edgeagentapis.v1.FileInfo';
+  proto.edgeagentapis.v1.FileInfo.displayName =
+    "proto.edgeagentapis.v1.FileInfo";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -834,7 +998,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.UploadFilesRes = function(opt_data) {
+proto.edgeagentapis.v1.UploadFilesRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.UploadFilesRes, jspb.Message);
@@ -843,7 +1007,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.UploadFilesRes.displayName = 'proto.edgeagentapis.v1.UploadFilesRes';
+  proto.edgeagentapis.v1.UploadFilesRes.displayName =
+    "proto.edgeagentapis.v1.UploadFilesRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -855,7 +1020,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.InfluxData = function(opt_data) {
+proto.edgeagentapis.v1.InfluxData = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.InfluxData, jspb.Message);
@@ -864,7 +1029,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.InfluxData.displayName = 'proto.edgeagentapis.v1.InfluxData';
+  proto.edgeagentapis.v1.InfluxData.displayName =
+    "proto.edgeagentapis.v1.InfluxData";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -876,8 +1042,15 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.Value = function(opt_data) {
-  jspb.Message.initialize(this, opt_data, 0, -1, null, proto.edgeagentapis.v1.Value.oneofGroups_);
+proto.edgeagentapis.v1.Value = function (opt_data) {
+  jspb.Message.initialize(
+    this,
+    opt_data,
+    0,
+    -1,
+    null,
+    proto.edgeagentapis.v1.Value.oneofGroups_
+  );
 };
 goog.inherits(proto.edgeagentapis.v1.Value, jspb.Message);
 if (goog.DEBUG && !COMPILED) {
@@ -885,7 +1058,7 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.Value.displayName = 'proto.edgeagentapis.v1.Value';
+  proto.edgeagentapis.v1.Value.displayName = "proto.edgeagentapis.v1.Value";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -897,16 +1070,22 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq = function(opt_data) {
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq = function (
+  opt_data
+) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
-goog.inherits(proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq, jspb.Message);
+goog.inherits(
+  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq,
+  jspb.Message
+);
 if (goog.DEBUG && !COMPILED) {
   /**
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.displayName = 'proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq';
+  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.displayName =
+    "proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -918,16 +1097,22 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes = function(opt_data) {
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes = function (
+  opt_data
+) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
-goog.inherits(proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes, jspb.Message);
+goog.inherits(
+  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes,
+  jspb.Message
+);
 if (goog.DEBUG && !COMPILED) {
   /**
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.displayName = 'proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes';
+  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.displayName =
+    "proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -939,7 +1124,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.ECDSAPubKey512 = function(opt_data) {
+proto.edgeagentapis.v1.ECDSAPubKey512 = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.ECDSAPubKey512, jspb.Message);
@@ -948,7 +1133,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.ECDSAPubKey512.displayName = 'proto.edgeagentapis.v1.ECDSAPubKey512';
+  proto.edgeagentapis.v1.ECDSAPubKey512.displayName =
+    "proto.edgeagentapis.v1.ECDSAPubKey512";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -960,7 +1146,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.AES128Key = function(opt_data) {
+proto.edgeagentapis.v1.AES128Key = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.AES128Key, jspb.Message);
@@ -969,7 +1155,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.AES128Key.displayName = 'proto.edgeagentapis.v1.AES128Key';
+  proto.edgeagentapis.v1.AES128Key.displayName =
+    "proto.edgeagentapis.v1.AES128Key";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -981,7 +1168,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.IsAuthorisedReq = function(opt_data) {
+proto.edgeagentapis.v1.IsAuthorisedReq = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.IsAuthorisedReq, jspb.Message);
@@ -990,7 +1177,8 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.IsAuthorisedReq.displayName = 'proto.edgeagentapis.v1.IsAuthorisedReq';
+  proto.edgeagentapis.v1.IsAuthorisedReq.displayName =
+    "proto.edgeagentapis.v1.IsAuthorisedReq";
 }
 /**
  * Generated by JsPbCodeGenerator.
@@ -1002,7 +1190,7 @@ if (goog.DEBUG && !COMPILED) {
  * @extends {jspb.Message}
  * @constructor
  */
-proto.edgeagentapis.v1.IsAuthorisedRes = function(opt_data) {
+proto.edgeagentapis.v1.IsAuthorisedRes = function (opt_data) {
   jspb.Message.initialize(this, opt_data, 0, -1, null, null);
 };
 goog.inherits(proto.edgeagentapis.v1.IsAuthorisedRes, jspb.Message);
@@ -1011,62 +1199,68 @@ if (goog.DEBUG && !COMPILED) {
    * @public
    * @override
    */
-  proto.edgeagentapis.v1.IsAuthorisedRes.displayName = 'proto.edgeagentapis.v1.IsAuthorisedRes';
+  proto.edgeagentapis.v1.IsAuthorisedRes.displayName =
+    "proto.edgeagentapis.v1.IsAuthorisedRes";
 }
-
-
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.GetDeviceUsersReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.GetDeviceUsersReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.GetDeviceUsersReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.GetDeviceUsersReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.GetDeviceUsersReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.GetDeviceUsersReq.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.GetDeviceUsersReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.GetDeviceUsersReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {};
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.GetDeviceUsersReq}
  */
-proto.edgeagentapis.v1.GetDeviceUsersReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.GetDeviceUsersReq.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.GetDeviceUsersReq;
-  return proto.edgeagentapis.v1.GetDeviceUsersReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.GetDeviceUsersReq();
+  return proto.edgeagentapis.v1.GetDeviceUsersReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -1075,32 +1269,35 @@ proto.edgeagentapis.v1.GetDeviceUsersReq.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.GetDeviceUsersReq}
  */
-proto.edgeagentapis.v1.GetDeviceUsersReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.GetDeviceUsersReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.GetDeviceUsersReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.GetDeviceUsersReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.GetDeviceUsersReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.GetDeviceUsersReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -1109,11 +1306,12 @@ proto.edgeagentapis.v1.GetDeviceUsersReq.prototype.serializeBinary = function() 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.GetDeviceUsersReq.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.GetDeviceUsersReq.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
 };
-
-
 
 /**
  * List of repeated fields within this message type.
@@ -1122,60 +1320,70 @@ proto.edgeagentapis.v1.GetDeviceUsersReq.serializeBinaryToWriter = function(mess
  */
 proto.edgeagentapis.v1.GetDeviceUsersRes.repeatedFields_ = [1];
 
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.GetDeviceUsersRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.GetDeviceUsersRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.GetDeviceUsersRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    deviceusersList: jspb.Message.toObjectList(msg.getDeviceusersList(),
-    proto.edgeagentapis.v1.DeviceUsers.toObject, includeInstance)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.GetDeviceUsersRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.GetDeviceUsersRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.GetDeviceUsersRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        deviceusersList: jspb.Message.toObjectList(
+          msg.getDeviceusersList(),
+          proto.edgeagentapis.v1.DeviceUsers.toObject,
+          includeInstance
+        ),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.GetDeviceUsersRes}
  */
-proto.edgeagentapis.v1.GetDeviceUsersRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.GetDeviceUsersRes.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.GetDeviceUsersRes;
-  return proto.edgeagentapis.v1.GetDeviceUsersRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.GetDeviceUsersRes();
+  return proto.edgeagentapis.v1.GetDeviceUsersRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -1184,37 +1392,43 @@ proto.edgeagentapis.v1.GetDeviceUsersRes.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.GetDeviceUsersRes}
  */
-proto.edgeagentapis.v1.GetDeviceUsersRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.GetDeviceUsersRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = new proto.edgeagentapis.v1.DeviceUsers();
+          reader.readMessage(
+            value,
+            proto.edgeagentapis.v1.DeviceUsers.deserializeBinaryFromReader
+          );
+          msg.addDeviceusers(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = new proto.edgeagentapis.v1.DeviceUsers;
-      reader.readMessage(value,proto.edgeagentapis.v1.DeviceUsers.deserializeBinaryFromReader);
-      msg.addDeviceusers(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.GetDeviceUsersRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.GetDeviceUsersRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -1223,7 +1437,10 @@ proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.serializeBinary = function() 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.GetDeviceUsersRes.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.GetDeviceUsersRes.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getDeviceusersList();
   if (f.length > 0) {
@@ -1235,100 +1452,118 @@ proto.edgeagentapis.v1.GetDeviceUsersRes.serializeBinaryToWriter = function(mess
   }
 };
 
-
 /**
  * repeated DeviceUsers deviceUsers = 1;
  * @return {!Array<!proto.edgeagentapis.v1.DeviceUsers>}
  */
-proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.getDeviceusersList = function() {
-  return /** @type{!Array<!proto.edgeagentapis.v1.DeviceUsers>} */ (
-    jspb.Message.getRepeatedWrapperField(this, proto.edgeagentapis.v1.DeviceUsers, 1));
-};
-
+proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.getDeviceusersList =
+  function () {
+    return /** @type{!Array<!proto.edgeagentapis.v1.DeviceUsers>} */ (
+      jspb.Message.getRepeatedWrapperField(
+        this,
+        proto.edgeagentapis.v1.DeviceUsers,
+        1
+      )
+    );
+  };
 
 /**
  * @param {!Array<!proto.edgeagentapis.v1.DeviceUsers>} value
  * @return {!proto.edgeagentapis.v1.GetDeviceUsersRes} returns this
-*/
-proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.setDeviceusersList = function(value) {
-  return jspb.Message.setRepeatedWrapperField(this, 1, value);
-};
-
+ */
+proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.setDeviceusersList =
+  function (value) {
+    return jspb.Message.setRepeatedWrapperField(this, 1, value);
+  };
 
 /**
  * @param {!proto.edgeagentapis.v1.DeviceUsers=} opt_value
  * @param {number=} opt_index
  * @return {!proto.edgeagentapis.v1.DeviceUsers}
  */
-proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.addDeviceusers = function(opt_value, opt_index) {
-  return jspb.Message.addToRepeatedWrapperField(this, 1, opt_value, proto.edgeagentapis.v1.DeviceUsers, opt_index);
+proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.addDeviceusers = function (
+  opt_value,
+  opt_index
+) {
+  return jspb.Message.addToRepeatedWrapperField(
+    this,
+    1,
+    opt_value,
+    proto.edgeagentapis.v1.DeviceUsers,
+    opt_index
+  );
 };
-
 
 /**
  * Clears the list making it empty but non-null.
  * @return {!proto.edgeagentapis.v1.GetDeviceUsersRes} returns this
  */
-proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.clearDeviceusersList = function() {
-  return this.setDeviceusersList([]);
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.DeviceUsers.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.DeviceUsers.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.DeviceUsers} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.DeviceUsers.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    email: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    sessionid: jspb.Message.getFieldWithDefault(msg, 2, "")
+proto.edgeagentapis.v1.GetDeviceUsersRes.prototype.clearDeviceusersList =
+  function () {
+    return this.setDeviceusersList([]);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.DeviceUsers.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.DeviceUsers.toObject(
+      opt_includeInstance,
+      this
+    );
+  };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.DeviceUsers} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.DeviceUsers.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        email: jspb.Message.getFieldWithDefault(msg, 1, ""),
+        sessionid: jspb.Message.getFieldWithDefault(msg, 2, ""),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.DeviceUsers}
  */
-proto.edgeagentapis.v1.DeviceUsers.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.DeviceUsers.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.DeviceUsers;
-  return proto.edgeagentapis.v1.DeviceUsers.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.DeviceUsers();
+  return proto.edgeagentapis.v1.DeviceUsers.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -1337,40 +1572,41 @@ proto.edgeagentapis.v1.DeviceUsers.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.DeviceUsers}
  */
-proto.edgeagentapis.v1.DeviceUsers.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.DeviceUsers.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setEmail(value);
-      break;
-    case 2:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setSessionid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setEmail(value);
+        break;
+      case 2:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setSessionid(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.DeviceUsers.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.DeviceUsers.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.DeviceUsers.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -1379,115 +1615,102 @@ proto.edgeagentapis.v1.DeviceUsers.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.DeviceUsers.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.DeviceUsers.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getEmail();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
   f = message.getSessionid();
   if (f.length > 0) {
-    writer.writeString(
-      2,
-      f
-    );
+    writer.writeString(2, f);
   }
 };
-
 
 /**
  * optional string email = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.DeviceUsers.prototype.getEmail = function() {
+proto.edgeagentapis.v1.DeviceUsers.prototype.getEmail = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.DeviceUsers} returns this
  */
-proto.edgeagentapis.v1.DeviceUsers.prototype.setEmail = function(value) {
+proto.edgeagentapis.v1.DeviceUsers.prototype.setEmail = function (value) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
-
 
 /**
  * optional string sessionID = 2;
  * @return {string}
  */
-proto.edgeagentapis.v1.DeviceUsers.prototype.getSessionid = function() {
+proto.edgeagentapis.v1.DeviceUsers.prototype.getSessionid = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.DeviceUsers} returns this
  */
-proto.edgeagentapis.v1.DeviceUsers.prototype.setSessionid = function(value) {
+proto.edgeagentapis.v1.DeviceUsers.prototype.setSessionid = function (value) {
   return jspb.Message.setProto3StringField(this, 2, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.Empty.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.Empty.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.Empty} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.Empty.toObject = function(includeInstance, msg) {
-  var f, obj = {
-
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.Empty.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.Empty.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.Empty} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.Empty.toObject = function (includeInstance, msg) {
+    var f,
+      obj = {};
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.Empty}
  */
-proto.edgeagentapis.v1.Empty.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.Empty.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.Empty;
+  var msg = new proto.edgeagentapis.v1.Empty();
   return proto.edgeagentapis.v1.Empty.deserializeBinaryFromReader(msg, reader);
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -1496,32 +1719,33 @@ proto.edgeagentapis.v1.Empty.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.Empty}
  */
-proto.edgeagentapis.v1.Empty.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.Empty.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    default:
-      reader.skipField();
-      break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.Empty.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.Empty.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.Empty.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -1530,65 +1754,73 @@ proto.edgeagentapis.v1.Empty.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.Empty.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.Empty.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.BiometricAuthReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.BiometricAuthReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.BiometricAuthReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.BiometricAuthReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    id: jspb.Message.getFieldWithDefault(msg, 1, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.BiometricAuthReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.BiometricAuthReq.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.BiometricAuthReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.BiometricAuthReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        id: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.BiometricAuthReq}
  */
-proto.edgeagentapis.v1.BiometricAuthReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.BiometricAuthReq.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.BiometricAuthReq;
-  return proto.edgeagentapis.v1.BiometricAuthReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.BiometricAuthReq();
+  return proto.edgeagentapis.v1.BiometricAuthReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -1597,36 +1829,41 @@ proto.edgeagentapis.v1.BiometricAuthReq.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.BiometricAuthReq}
  */
-proto.edgeagentapis.v1.BiometricAuthReq.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.BiometricAuthReq.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setId(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setId(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.BiometricAuthReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.BiometricAuthReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.BiometricAuthReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.BiometricAuthReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -1635,90 +1872,93 @@ proto.edgeagentapis.v1.BiometricAuthReq.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.BiometricAuthReq.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.BiometricAuthReq.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getId();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
 };
-
 
 /**
  * optional string id = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.BiometricAuthReq.prototype.getId = function() {
+proto.edgeagentapis.v1.BiometricAuthReq.prototype.getId = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.BiometricAuthReq} returns this
  */
-proto.edgeagentapis.v1.BiometricAuthReq.prototype.setId = function(value) {
+proto.edgeagentapis.v1.BiometricAuthReq.prototype.setId = function (value) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.BiometricAuthRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.BiometricAuthRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.BiometricAuthRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.BiometricAuthRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    verificationurl: jspb.Message.getFieldWithDefault(msg, 1, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.BiometricAuthRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.BiometricAuthRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.BiometricAuthRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.BiometricAuthRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        verificationurl: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.BiometricAuthRes}
  */
-proto.edgeagentapis.v1.BiometricAuthRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.BiometricAuthRes.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.BiometricAuthRes;
-  return proto.edgeagentapis.v1.BiometricAuthRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.BiometricAuthRes();
+  return proto.edgeagentapis.v1.BiometricAuthRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -1727,36 +1967,41 @@ proto.edgeagentapis.v1.BiometricAuthRes.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.BiometricAuthRes}
  */
-proto.edgeagentapis.v1.BiometricAuthRes.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.BiometricAuthRes.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setVerificationurl(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setVerificationurl(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.BiometricAuthRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.BiometricAuthRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.BiometricAuthRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.BiometricAuthRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -1765,36 +2010,36 @@ proto.edgeagentapis.v1.BiometricAuthRes.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.BiometricAuthRes.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.BiometricAuthRes.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getVerificationurl();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
 };
-
 
 /**
  * optional string verificationURL = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.BiometricAuthRes.prototype.getVerificationurl = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
-};
-
+proto.edgeagentapis.v1.BiometricAuthRes.prototype.getVerificationurl =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 1, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.BiometricAuthRes} returns this
  */
-proto.edgeagentapis.v1.BiometricAuthRes.prototype.setVerificationurl = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
-};
-
-
+proto.edgeagentapis.v1.BiometricAuthRes.prototype.setVerificationurl =
+  function (value) {
+    return jspb.Message.setProto3StringField(this, 1, value);
+  };
 
 /**
  * List of repeated fields within this message type.
@@ -1803,61 +2048,71 @@ proto.edgeagentapis.v1.BiometricAuthRes.prototype.setVerificationurl = function(
  */
 proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.repeatedFields_ = [2];
 
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.toObject(opt_includeInstance, this);
-};
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        agentdid: jspb.Message.getFieldWithDefault(msg, 1, ""),
+        dataList:
+          (f = jspb.Message.getRepeatedField(msg, 2)) == null ? undefined : f,
+        influxdata:
+          (f = msg.getInfluxdata()) &&
+          proto.edgeagentapis.v1.InfluxData.toObject(includeInstance, f),
+      };
 
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    agentdid: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    dataList: (f = jspb.Message.getRepeatedField(msg, 2)) == null ? undefined : f,
-    influxdata: (f = msg.getInfluxdata()) && proto.edgeagentapis.v1.InfluxData.toObject(includeInstance, f)
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
   };
-
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
 }
-
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.deserializeBinary = function(bytes) {
-  var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq;
-  return proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.deserializeBinaryFromReader(msg, reader);
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.deserializeBinary =
+  function (bytes) {
+    var reader = new jspb.BinaryReader(bytes);
+    var msg = new proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq();
+    return proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.deserializeBinaryFromReader(
+      msg,
+      reader
+    );
+  };
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -1866,45 +2121,51 @@ proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.deserializeBinary = fun
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setAgentdid(value);
+          break;
+        case 2:
+          var value = /** @type {string} */ (reader.readString());
+          msg.addData(value);
+          break;
+        case 3:
+          var value = new proto.edgeagentapis.v1.InfluxData();
+          reader.readMessage(
+            value,
+            proto.edgeagentapis.v1.InfluxData.deserializeBinaryFromReader
+          );
+          msg.setInfluxdata(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setAgentdid(value);
-      break;
-    case 2:
-      var value = /** @type {string} */ (reader.readString());
-      msg.addData(value);
-      break;
-    case 3:
-      var value = new proto.edgeagentapis.v1.InfluxData;
-      reader.readMessage(value,proto.edgeagentapis.v1.InfluxData.deserializeBinaryFromReader);
-      msg.setInfluxdata(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -1913,179 +2174,184 @@ proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.serializeBina
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getAgentdid();
-  if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
-  }
-  f = message.getDataList();
-  if (f.length > 0) {
-    writer.writeRepeatedString(
-      2,
-      f
-    );
-  }
-  f = message.getInfluxdata();
-  if (f != null) {
-    writer.writeMessage(
-      3,
-      f,
-      proto.edgeagentapis.v1.InfluxData.serializeBinaryToWriter
-    );
-  }
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getAgentdid();
+    if (f.length > 0) {
+      writer.writeString(1, f);
+    }
+    f = message.getDataList();
+    if (f.length > 0) {
+      writer.writeRepeatedString(2, f);
+    }
+    f = message.getInfluxdata();
+    if (f != null) {
+      writer.writeMessage(
+        3,
+        f,
+        proto.edgeagentapis.v1.InfluxData.serializeBinaryToWriter
+      );
+    }
+  };
 
 /**
  * optional string agentDID = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.getAgentdid = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.getAgentdid =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 1, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq} returns this
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.setAgentdid = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.setAgentdid =
+  function (value) {
+    return jspb.Message.setProto3StringField(this, 1, value);
+  };
 
 /**
  * repeated string data = 2;
  * @return {!Array<string>}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.getDataList = function() {
-  return /** @type {!Array<string>} */ (jspb.Message.getRepeatedField(this, 2));
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.getDataList =
+  function () {
+    return /** @type {!Array<string>} */ (
+      jspb.Message.getRepeatedField(this, 2)
+    );
+  };
 
 /**
  * @param {!Array<string>} value
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq} returns this
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.setDataList = function(value) {
-  return jspb.Message.setField(this, 2, value || []);
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.setDataList =
+  function (value) {
+    return jspb.Message.setField(this, 2, value || []);
+  };
 
 /**
  * @param {string} value
  * @param {number=} opt_index
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq} returns this
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.addData = function(value, opt_index) {
-  return jspb.Message.addToRepeatedField(this, 2, value, opt_index);
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.addData =
+  function (value, opt_index) {
+    return jspb.Message.addToRepeatedField(this, 2, value, opt_index);
+  };
 
 /**
  * Clears the list making it empty but non-null.
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq} returns this
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.clearDataList = function() {
-  return this.setDataList([]);
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.clearDataList =
+  function () {
+    return this.setDataList([]);
+  };
 
 /**
  * optional InfluxData influxData = 3;
  * @return {?proto.edgeagentapis.v1.InfluxData}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.getInfluxdata = function() {
-  return /** @type{?proto.edgeagentapis.v1.InfluxData} */ (
-    jspb.Message.getWrapperField(this, proto.edgeagentapis.v1.InfluxData, 3));
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.getInfluxdata =
+  function () {
+    return /** @type{?proto.edgeagentapis.v1.InfluxData} */ (
+      jspb.Message.getWrapperField(this, proto.edgeagentapis.v1.InfluxData, 3)
+    );
+  };
 
 /**
  * @param {?proto.edgeagentapis.v1.InfluxData|undefined} value
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq} returns this
-*/
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.setInfluxdata = function(value) {
-  return jspb.Message.setWrapperField(this, 3, value);
-};
-
+ */
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.setInfluxdata =
+  function (value) {
+    return jspb.Message.setWrapperField(this, 3, value);
+  };
 
 /**
  * Clears the message field making it undefined.
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq} returns this
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.clearInfluxdata = function() {
-  return this.setInfluxdata(undefined);
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.clearInfluxdata =
+  function () {
+    return this.setInfluxdata(undefined);
+  };
 
 /**
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.hasInfluxdata = function() {
-  return jspb.Message.getField(this, 3) != null;
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false)
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsReq.prototype.hasInfluxdata =
+  function () {
+    return jspb.Message.getField(this, 3) != null;
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.deserializeBinary = function(bytes) {
-  var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes;
-  return proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.deserializeBinaryFromReader(msg, reader);
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.deserializeBinary =
+  function (bytes) {
+    var reader = new jspb.BinaryReader(bytes);
+    var msg = new proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes();
+    return proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.deserializeBinaryFromReader(
+      msg,
+      reader
+    );
+  };
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -2094,36 +2360,39 @@ proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.deserializeBinary = fun
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {boolean} */ (reader.readBool());
+          msg.setResult(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setResult(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -2132,90 +2401,97 @@ proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.prototype.serializeBina
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getResult();
-  if (f) {
-    writer.writeBool(
-      1,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getResult();
+    if (f) {
+      writer.writeBool(1, f);
+    }
+  };
 
 /**
  * optional bool result = 1;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.prototype.getResult = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 1, false));
-};
-
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.prototype.getResult =
+  function () {
+    return /** @type {boolean} */ (
+      jspb.Message.getBooleanFieldWithDefault(this, 1, false)
+    );
+  };
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes} returns this
  */
-proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.prototype.setResult = function(value) {
-  return jspb.Message.setProto3BooleanField(this, 1, value);
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.GetOnboardingPackageReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.GetOnboardingPackageReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.GetOnboardingPackageReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.GetOnboardingPackageReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    did: jspb.Message.getFieldWithDefault(msg, 1, "")
+proto.edgeagentapis.v1.SendDeviceDataWithCustomFieldsRes.prototype.setResult =
+  function (value) {
+    return jspb.Message.setProto3BooleanField(this, 1, value);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.GetOnboardingPackageReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.GetOnboardingPackageReq.toObject(
+      opt_includeInstance,
+      this
+    );
+  };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.GetOnboardingPackageReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.GetOnboardingPackageReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        did: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.GetOnboardingPackageReq}
  */
-proto.edgeagentapis.v1.GetOnboardingPackageReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.GetOnboardingPackageReq.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.GetOnboardingPackageReq;
-  return proto.edgeagentapis.v1.GetOnboardingPackageReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.GetOnboardingPackageReq();
+  return proto.edgeagentapis.v1.GetOnboardingPackageReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -2224,36 +2500,39 @@ proto.edgeagentapis.v1.GetOnboardingPackageReq.deserializeBinary = function(byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.GetOnboardingPackageReq}
  */
-proto.edgeagentapis.v1.GetOnboardingPackageReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.GetOnboardingPackageReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.GetOnboardingPackageReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.GetOnboardingPackageReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.GetOnboardingPackageReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.GetOnboardingPackageReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -2262,90 +2541,95 @@ proto.edgeagentapis.v1.GetOnboardingPackageReq.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.GetOnboardingPackageReq.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getDid();
-  if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.GetOnboardingPackageReq.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getDid();
+    if (f.length > 0) {
+      writer.writeString(1, f);
+    }
+  };
 
 /**
  * optional string did = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.GetOnboardingPackageReq.prototype.getDid = function() {
+proto.edgeagentapis.v1.GetOnboardingPackageReq.prototype.getDid = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.GetOnboardingPackageReq} returns this
  */
-proto.edgeagentapis.v1.GetOnboardingPackageReq.prototype.setDid = function(value) {
+proto.edgeagentapis.v1.GetOnboardingPackageReq.prototype.setDid = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.GetOnboardingPackageRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.GetOnboardingPackageRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.GetOnboardingPackageRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.GetOnboardingPackageRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    onboardingpkg: jspb.Message.getFieldWithDefault(msg, 1, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.GetOnboardingPackageRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.GetOnboardingPackageRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.GetOnboardingPackageRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.GetOnboardingPackageRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        onboardingpkg: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.GetOnboardingPackageRes}
  */
-proto.edgeagentapis.v1.GetOnboardingPackageRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.GetOnboardingPackageRes.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.GetOnboardingPackageRes;
-  return proto.edgeagentapis.v1.GetOnboardingPackageRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.GetOnboardingPackageRes();
+  return proto.edgeagentapis.v1.GetOnboardingPackageRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -2354,36 +2638,39 @@ proto.edgeagentapis.v1.GetOnboardingPackageRes.deserializeBinary = function(byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.GetOnboardingPackageRes}
  */
-proto.edgeagentapis.v1.GetOnboardingPackageRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.GetOnboardingPackageRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setOnboardingpkg(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setOnboardingpkg(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.GetOnboardingPackageRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.GetOnboardingPackageRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.GetOnboardingPackageRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.GetOnboardingPackageRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -2392,90 +2679,95 @@ proto.edgeagentapis.v1.GetOnboardingPackageRes.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.GetOnboardingPackageRes.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getOnboardingpkg();
-  if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.GetOnboardingPackageRes.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getOnboardingpkg();
+    if (f.length > 0) {
+      writer.writeString(1, f);
+    }
+  };
 
 /**
  * optional string onboardingPkg = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.GetOnboardingPackageRes.prototype.getOnboardingpkg = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
-};
-
+proto.edgeagentapis.v1.GetOnboardingPackageRes.prototype.getOnboardingpkg =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 1, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.GetOnboardingPackageRes} returns this
  */
-proto.edgeagentapis.v1.GetOnboardingPackageRes.prototype.setOnboardingpkg = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.GetTokenReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.GetTokenReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.GetTokenReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.GetTokenReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    username: jspb.Message.getFieldWithDefault(msg, 1, "")
+proto.edgeagentapis.v1.GetOnboardingPackageRes.prototype.setOnboardingpkg =
+  function (value) {
+    return jspb.Message.setProto3StringField(this, 1, value);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.GetTokenReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.GetTokenReq.toObject(
+      opt_includeInstance,
+      this
+    );
+  };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.GetTokenReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.GetTokenReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        username: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.GetTokenReq}
  */
-proto.edgeagentapis.v1.GetTokenReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.GetTokenReq.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.GetTokenReq;
-  return proto.edgeagentapis.v1.GetTokenReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.GetTokenReq();
+  return proto.edgeagentapis.v1.GetTokenReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -2484,36 +2776,37 @@ proto.edgeagentapis.v1.GetTokenReq.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.GetTokenReq}
  */
-proto.edgeagentapis.v1.GetTokenReq.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.GetTokenReq.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setUsername(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setUsername(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.GetTokenReq.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.GetTokenReq.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.GetTokenReq.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -2522,90 +2815,93 @@ proto.edgeagentapis.v1.GetTokenReq.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.GetTokenReq.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.GetTokenReq.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getUsername();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
 };
-
 
 /**
  * optional string username = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.GetTokenReq.prototype.getUsername = function() {
+proto.edgeagentapis.v1.GetTokenReq.prototype.getUsername = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.GetTokenReq} returns this
  */
-proto.edgeagentapis.v1.GetTokenReq.prototype.setUsername = function(value) {
+proto.edgeagentapis.v1.GetTokenReq.prototype.setUsername = function (value) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.GetTokenRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.GetTokenRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.GetTokenRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.GetTokenRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    token: jspb.Message.getFieldWithDefault(msg, 1, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.GetTokenRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.GetTokenRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.GetTokenRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.GetTokenRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        token: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.GetTokenRes}
  */
-proto.edgeagentapis.v1.GetTokenRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.GetTokenRes.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.GetTokenRes;
-  return proto.edgeagentapis.v1.GetTokenRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.GetTokenRes();
+  return proto.edgeagentapis.v1.GetTokenRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -2614,36 +2910,37 @@ proto.edgeagentapis.v1.GetTokenRes.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.GetTokenRes}
  */
-proto.edgeagentapis.v1.GetTokenRes.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.GetTokenRes.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setToken(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setToken(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.GetTokenRes.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.GetTokenRes.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.GetTokenRes.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -2652,92 +2949,95 @@ proto.edgeagentapis.v1.GetTokenRes.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.GetTokenRes.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.GetTokenRes.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getToken();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
 };
-
 
 /**
  * optional string token = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.GetTokenRes.prototype.getToken = function() {
+proto.edgeagentapis.v1.GetTokenRes.prototype.getToken = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.GetTokenRes} returns this
  */
-proto.edgeagentapis.v1.GetTokenRes.prototype.setToken = function(value) {
+proto.edgeagentapis.v1.GetTokenRes.prototype.setToken = function (value) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.VerifySignatureReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.VerifySignatureReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.VerifySignatureReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.VerifySignatureReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    signature: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    payload: jspb.Message.getFieldWithDefault(msg, 2, ""),
-    did: jspb.Message.getFieldWithDefault(msg, 3, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.VerifySignatureReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.VerifySignatureReq.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.VerifySignatureReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.VerifySignatureReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        signature: jspb.Message.getFieldWithDefault(msg, 1, ""),
+        payload: jspb.Message.getFieldWithDefault(msg, 2, ""),
+        did: jspb.Message.getFieldWithDefault(msg, 3, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.VerifySignatureReq}
  */
-proto.edgeagentapis.v1.VerifySignatureReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.VerifySignatureReq.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.VerifySignatureReq;
-  return proto.edgeagentapis.v1.VerifySignatureReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.VerifySignatureReq();
+  return proto.edgeagentapis.v1.VerifySignatureReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -2746,44 +3046,47 @@ proto.edgeagentapis.v1.VerifySignatureReq.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.VerifySignatureReq}
  */
-proto.edgeagentapis.v1.VerifySignatureReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.VerifySignatureReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setSignature(value);
+          break;
+        case 2:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setPayload(value);
+          break;
+        case 3:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setSignature(value);
-      break;
-    case 2:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setPayload(value);
-      break;
-    case 3:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.VerifySignatureReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.VerifySignatureReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.VerifySignatureReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.VerifySignatureReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -2792,140 +3095,137 @@ proto.edgeagentapis.v1.VerifySignatureReq.prototype.serializeBinary = function()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.VerifySignatureReq.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.VerifySignatureReq.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getSignature();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
   f = message.getPayload();
   if (f.length > 0) {
-    writer.writeString(
-      2,
-      f
-    );
+    writer.writeString(2, f);
   }
   f = message.getDid();
   if (f.length > 0) {
-    writer.writeString(
-      3,
-      f
-    );
+    writer.writeString(3, f);
   }
 };
-
 
 /**
  * optional string signature = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.VerifySignatureReq.prototype.getSignature = function() {
+proto.edgeagentapis.v1.VerifySignatureReq.prototype.getSignature = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.VerifySignatureReq} returns this
  */
-proto.edgeagentapis.v1.VerifySignatureReq.prototype.setSignature = function(value) {
+proto.edgeagentapis.v1.VerifySignatureReq.prototype.setSignature = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
-
 
 /**
  * optional string payload = 2;
  * @return {string}
  */
-proto.edgeagentapis.v1.VerifySignatureReq.prototype.getPayload = function() {
+proto.edgeagentapis.v1.VerifySignatureReq.prototype.getPayload = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.VerifySignatureReq} returns this
  */
-proto.edgeagentapis.v1.VerifySignatureReq.prototype.setPayload = function(value) {
+proto.edgeagentapis.v1.VerifySignatureReq.prototype.setPayload = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 2, value);
 };
-
 
 /**
  * optional string did = 3;
  * @return {string}
  */
-proto.edgeagentapis.v1.VerifySignatureReq.prototype.getDid = function() {
+proto.edgeagentapis.v1.VerifySignatureReq.prototype.getDid = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.VerifySignatureReq} returns this
  */
-proto.edgeagentapis.v1.VerifySignatureReq.prototype.setDid = function(value) {
+proto.edgeagentapis.v1.VerifySignatureReq.prototype.setDid = function (value) {
   return jspb.Message.setProto3StringField(this, 3, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.VerifySignatureRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.VerifySignatureRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.VerifySignatureRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.VerifySignatureRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    isvalid: jspb.Message.getBooleanFieldWithDefault(msg, 1, false)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.VerifySignatureRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.VerifySignatureRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.VerifySignatureRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.VerifySignatureRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        isvalid: jspb.Message.getBooleanFieldWithDefault(msg, 1, false),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.VerifySignatureRes}
  */
-proto.edgeagentapis.v1.VerifySignatureRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.VerifySignatureRes.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.VerifySignatureRes;
-  return proto.edgeagentapis.v1.VerifySignatureRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.VerifySignatureRes();
+  return proto.edgeagentapis.v1.VerifySignatureRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -2934,36 +3234,39 @@ proto.edgeagentapis.v1.VerifySignatureRes.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.VerifySignatureRes}
  */
-proto.edgeagentapis.v1.VerifySignatureRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.VerifySignatureRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {boolean} */ (reader.readBool());
+          msg.setIsvalid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setIsvalid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.VerifySignatureRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.VerifySignatureRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.VerifySignatureRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.VerifySignatureRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -2972,91 +3275,100 @@ proto.edgeagentapis.v1.VerifySignatureRes.prototype.serializeBinary = function()
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.VerifySignatureRes.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.VerifySignatureRes.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getIsvalid();
   if (f) {
-    writer.writeBool(
-      1,
-      f
-    );
+    writer.writeBool(1, f);
   }
 };
-
 
 /**
  * optional bool isValid = 1;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.VerifySignatureRes.prototype.getIsvalid = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 1, false));
+proto.edgeagentapis.v1.VerifySignatureRes.prototype.getIsvalid = function () {
+  return /** @type {boolean} */ (
+    jspb.Message.getBooleanFieldWithDefault(this, 1, false)
+  );
 };
-
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.VerifySignatureRes} returns this
  */
-proto.edgeagentapis.v1.VerifySignatureRes.prototype.setIsvalid = function(value) {
+proto.edgeagentapis.v1.VerifySignatureRes.prototype.setIsvalid = function (
+  value
+) {
   return jspb.Message.setProto3BooleanField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.SignWithIdentityReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.SignWithIdentityReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.SignWithIdentityReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.SignWithIdentityReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    payload: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    did: jspb.Message.getFieldWithDefault(msg, 2, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.SignWithIdentityReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.SignWithIdentityReq.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.SignWithIdentityReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.SignWithIdentityReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        payload: jspb.Message.getFieldWithDefault(msg, 1, ""),
+        did: jspb.Message.getFieldWithDefault(msg, 2, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.SignWithIdentityReq}
  */
-proto.edgeagentapis.v1.SignWithIdentityReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.SignWithIdentityReq.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.SignWithIdentityReq;
-  return proto.edgeagentapis.v1.SignWithIdentityReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.SignWithIdentityReq();
+  return proto.edgeagentapis.v1.SignWithIdentityReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -3065,40 +3377,43 @@ proto.edgeagentapis.v1.SignWithIdentityReq.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.SignWithIdentityReq}
  */
-proto.edgeagentapis.v1.SignWithIdentityReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.SignWithIdentityReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setPayload(value);
+          break;
+        case 2:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setPayload(value);
-      break;
-    case 2:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.SignWithIdentityReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.SignWithIdentityReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.SignWithIdentityReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.SignWithIdentityReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -3107,115 +3422,117 @@ proto.edgeagentapis.v1.SignWithIdentityReq.prototype.serializeBinary = function(
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.SignWithIdentityReq.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.SignWithIdentityReq.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getPayload();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
   f = message.getDid();
   if (f.length > 0) {
-    writer.writeString(
-      2,
-      f
-    );
+    writer.writeString(2, f);
   }
 };
-
 
 /**
  * optional string payload = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.SignWithIdentityReq.prototype.getPayload = function() {
+proto.edgeagentapis.v1.SignWithIdentityReq.prototype.getPayload = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.SignWithIdentityReq} returns this
  */
-proto.edgeagentapis.v1.SignWithIdentityReq.prototype.setPayload = function(value) {
+proto.edgeagentapis.v1.SignWithIdentityReq.prototype.setPayload = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
-
 
 /**
  * optional string did = 2;
  * @return {string}
  */
-proto.edgeagentapis.v1.SignWithIdentityReq.prototype.getDid = function() {
+proto.edgeagentapis.v1.SignWithIdentityReq.prototype.getDid = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.SignWithIdentityReq} returns this
  */
-proto.edgeagentapis.v1.SignWithIdentityReq.prototype.setDid = function(value) {
+proto.edgeagentapis.v1.SignWithIdentityReq.prototype.setDid = function (value) {
   return jspb.Message.setProto3StringField(this, 2, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.SignWithIdentityRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.SignWithIdentityRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.SignWithIdentityRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.SignWithIdentityRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    signature: jspb.Message.getFieldWithDefault(msg, 1, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.SignWithIdentityRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.SignWithIdentityRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.SignWithIdentityRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.SignWithIdentityRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        signature: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.SignWithIdentityRes}
  */
-proto.edgeagentapis.v1.SignWithIdentityRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.SignWithIdentityRes.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.SignWithIdentityRes;
-  return proto.edgeagentapis.v1.SignWithIdentityRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.SignWithIdentityRes();
+  return proto.edgeagentapis.v1.SignWithIdentityRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -3224,36 +3541,39 @@ proto.edgeagentapis.v1.SignWithIdentityRes.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.SignWithIdentityRes}
  */
-proto.edgeagentapis.v1.SignWithIdentityRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.SignWithIdentityRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setSignature(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setSignature(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.SignWithIdentityRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.SignWithIdentityRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.SignWithIdentityRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.SignWithIdentityRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -3262,91 +3582,99 @@ proto.edgeagentapis.v1.SignWithIdentityRes.prototype.serializeBinary = function(
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.SignWithIdentityRes.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.SignWithIdentityRes.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getSignature();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
 };
-
 
 /**
  * optional string signature = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.SignWithIdentityRes.prototype.getSignature = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
-};
-
+proto.edgeagentapis.v1.SignWithIdentityRes.prototype.getSignature =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 1, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.SignWithIdentityRes} returns this
  */
-proto.edgeagentapis.v1.SignWithIdentityRes.prototype.setSignature = function(value) {
+proto.edgeagentapis.v1.SignWithIdentityRes.prototype.setSignature = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.toObject(opt_includeInstance, this);
-};
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        payload: msg.getPayload_asB64(),
+        did: jspb.Message.getFieldWithDefault(msg, 2, ""),
+      };
 
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    payload: msg.getPayload_asB64(),
-    did: jspb.Message.getFieldWithDefault(msg, 2, "")
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
   };
-
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
 }
-
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.deserializeBinary = function(bytes) {
-  var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq;
-  return proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.deserializeBinaryFromReader(msg, reader);
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.deserializeBinary =
+  function (bytes) {
+    var reader = new jspb.BinaryReader(bytes);
+    var msg = new proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq();
+    return proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.deserializeBinaryFromReader(
+      msg,
+      reader
+    );
+  };
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -3355,40 +3683,43 @@ proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.deserializeBinary = functi
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {!Uint8Array} */ (reader.readBytes());
+          msg.setPayload(value);
+          break;
+        case 2:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {!Uint8Array} */ (reader.readBytes());
-      msg.setPayload(value);
-      break;
-    case 2:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -3397,44 +3728,39 @@ proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.serializeBinary 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getPayload_asU8();
-  if (f.length > 0) {
-    writer.writeBytes(
-      1,
-      f
-    );
-  }
-  f = message.getDid();
-  if (f.length > 0) {
-    writer.writeString(
-      2,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getPayload_asU8();
+    if (f.length > 0) {
+      writer.writeBytes(1, f);
+    }
+    f = message.getDid();
+    if (f.length > 0) {
+      writer.writeString(2, f);
+    }
+  };
 
 /**
  * optional bytes payload = 1;
  * @return {!(string|Uint8Array)}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.getPayload = function() {
-  return /** @type {!(string|Uint8Array)} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.getPayload =
+  function () {
+    return /** @type {!(string|Uint8Array)} */ (
+      jspb.Message.getFieldWithDefault(this, 1, "")
+    );
+  };
 
 /**
  * optional bytes payload = 1;
  * This is a type-conversion wrapper around `getPayload()`
  * @return {string}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.getPayload_asB64 = function() {
-  return /** @type {string} */ (jspb.Message.bytesAsB64(
-      this.getPayload()));
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.getPayload_asB64 =
+  function () {
+    return /** @type {string} */ (jspb.Message.bytesAsB64(this.getPayload()));
+  };
 
 /**
  * optional bytes payload = 1;
@@ -3443,93 +3769,102 @@ proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.getPayload_asB64
  * This is a type-conversion wrapper around `getPayload()`
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.getPayload_asU8 = function() {
-  return /** @type {!Uint8Array} */ (jspb.Message.bytesAsU8(
-      this.getPayload()));
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.getPayload_asU8 =
+  function () {
+    return /** @type {!Uint8Array} */ (
+      jspb.Message.bytesAsU8(this.getPayload())
+    );
+  };
 
 /**
  * @param {!(string|Uint8Array)} value
  * @return {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq} returns this
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.setPayload = function(value) {
-  return jspb.Message.setProto3BytesField(this, 1, value);
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.setPayload =
+  function (value) {
+    return jspb.Message.setProto3BytesField(this, 1, value);
+  };
 
 /**
  * optional string did = 2;
  * @return {string}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.getDid = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.getDid =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 2, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq} returns this
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.setDid = function(value) {
-  return jspb.Message.setProto3StringField(this, 2, value);
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    signature: jspb.Message.getFieldWithDefault(msg, 1, "")
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityReq.prototype.setDid =
+  function (value) {
+    return jspb.Message.setProto3StringField(this, 2, value);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        signature: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.deserializeBinary = function(bytes) {
-  var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes;
-  return proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.deserializeBinaryFromReader(msg, reader);
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.deserializeBinary =
+  function (bytes) {
+    var reader = new jspb.BinaryReader(bytes);
+    var msg = new proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes();
+    return proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.deserializeBinaryFromReader(
+      msg,
+      reader
+    );
+  };
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -3538,36 +3873,39 @@ proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.deserializeBinary = functi
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setSignature(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setSignature(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -3576,92 +3914,97 @@ proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.prototype.serializeBinary 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getSignature();
-  if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getSignature();
+    if (f.length > 0) {
+      writer.writeString(1, f);
+    }
+  };
 
 /**
  * optional string signature = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.prototype.getSignature = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
-};
-
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.prototype.getSignature =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 1, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes} returns this
  */
-proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.prototype.setSignature = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    signature: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    payload: msg.getPayload_asB64(),
-    did: jspb.Message.getFieldWithDefault(msg, 3, "")
+proto.edgeagentapis.v1.SignBytePayloadWithIdentityRes.prototype.setSignature =
+  function (value) {
+    return jspb.Message.setProto3StringField(this, 1, value);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        signature: jspb.Message.getFieldWithDefault(msg, 1, ""),
+        payload: msg.getPayload_asB64(),
+        did: jspb.Message.getFieldWithDefault(msg, 3, ""),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.deserializeBinary = function(bytes) {
-  var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq;
-  return proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.deserializeBinaryFromReader(msg, reader);
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.deserializeBinary =
+  function (bytes) {
+    var reader = new jspb.BinaryReader(bytes);
+    var msg = new proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq();
+    return proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.deserializeBinaryFromReader(
+      msg,
+      reader
+    );
+  };
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -3670,44 +4013,47 @@ proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.deserializeBinary = func
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setSignature(value);
+          break;
+        case 2:
+          var value = /** @type {!Uint8Array} */ (reader.readBytes());
+          msg.setPayload(value);
+          break;
+        case 3:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setSignature(value);
-      break;
-    case 2:
-      var value = /** @type {!Uint8Array} */ (reader.readBytes());
-      msg.setPayload(value);
-      break;
-    case 3:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -3716,69 +4062,63 @@ proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.serializeBinar
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getSignature();
-  if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
-  }
-  f = message.getPayload_asU8();
-  if (f.length > 0) {
-    writer.writeBytes(
-      2,
-      f
-    );
-  }
-  f = message.getDid();
-  if (f.length > 0) {
-    writer.writeString(
-      3,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getSignature();
+    if (f.length > 0) {
+      writer.writeString(1, f);
+    }
+    f = message.getPayload_asU8();
+    if (f.length > 0) {
+      writer.writeBytes(2, f);
+    }
+    f = message.getDid();
+    if (f.length > 0) {
+      writer.writeString(3, f);
+    }
+  };
 
 /**
  * optional string signature = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getSignature = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getSignature =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 1, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq} returns this
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.setSignature = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.setSignature =
+  function (value) {
+    return jspb.Message.setProto3StringField(this, 1, value);
+  };
 
 /**
  * optional bytes payload = 2;
  * @return {!(string|Uint8Array)}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getPayload = function() {
-  return /** @type {!(string|Uint8Array)} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getPayload =
+  function () {
+    return /** @type {!(string|Uint8Array)} */ (
+      jspb.Message.getFieldWithDefault(this, 2, "")
+    );
+  };
 
 /**
  * optional bytes payload = 2;
  * This is a type-conversion wrapper around `getPayload()`
  * @return {string}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getPayload_asB64 = function() {
-  return /** @type {string} */ (jspb.Message.bytesAsB64(
-      this.getPayload()));
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getPayload_asB64 =
+  function () {
+    return /** @type {string} */ (jspb.Message.bytesAsB64(this.getPayload()));
+  };
 
 /**
  * optional bytes payload = 2;
@@ -3787,93 +4127,102 @@ proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getPayload_asB
  * This is a type-conversion wrapper around `getPayload()`
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getPayload_asU8 = function() {
-  return /** @type {!Uint8Array} */ (jspb.Message.bytesAsU8(
-      this.getPayload()));
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getPayload_asU8 =
+  function () {
+    return /** @type {!Uint8Array} */ (
+      jspb.Message.bytesAsU8(this.getPayload())
+    );
+  };
 
 /**
  * @param {!(string|Uint8Array)} value
  * @return {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq} returns this
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.setPayload = function(value) {
-  return jspb.Message.setProto3BytesField(this, 2, value);
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.setPayload =
+  function (value) {
+    return jspb.Message.setProto3BytesField(this, 2, value);
+  };
 
 /**
  * optional string did = 3;
  * @return {string}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getDid = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.getDid =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 3, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq} returns this
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.setDid = function(value) {
-  return jspb.Message.setProto3StringField(this, 3, value);
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    isvalid: jspb.Message.getBooleanFieldWithDefault(msg, 1, false)
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityReq.prototype.setDid =
+  function (value) {
+    return jspb.Message.setProto3StringField(this, 3, value);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        isvalid: jspb.Message.getBooleanFieldWithDefault(msg, 1, false),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.deserializeBinary = function(bytes) {
-  var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes;
-  return proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.deserializeBinaryFromReader(msg, reader);
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.deserializeBinary =
+  function (bytes) {
+    var reader = new jspb.BinaryReader(bytes);
+    var msg = new proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes();
+    return proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.deserializeBinaryFromReader(
+      msg,
+      reader
+    );
+  };
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -3882,36 +4231,39 @@ proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.deserializeBinary = func
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {boolean} */ (reader.readBool());
+          msg.setIsvalid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setIsvalid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -3920,90 +4272,95 @@ proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.prototype.serializeBinar
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getIsvalid();
-  if (f) {
-    writer.writeBool(
-      1,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getIsvalid();
+    if (f) {
+      writer.writeBool(1, f);
+    }
+  };
 
 /**
  * optional bool isValid = 1;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.prototype.getIsvalid = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 1, false));
-};
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.prototype.getIsvalid =
+  function () {
+    return /** @type {boolean} */ (
+      jspb.Message.getBooleanFieldWithDefault(this, 1, false)
+    );
+  };
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes} returns this
  */
-proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.prototype.setIsvalid = function(value) {
-  return jspb.Message.setProto3BooleanField(this, 1, value);
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.CreateDeviceIdentityReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.CreateDeviceIdentityReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.CreateDeviceIdentityReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.CreateDeviceIdentityReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-
+proto.edgeagentapis.v1.VerifyBytePayloadWithIdentityRes.prototype.setIsvalid =
+  function (value) {
+    return jspb.Message.setProto3BooleanField(this, 1, value);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.CreateDeviceIdentityReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.CreateDeviceIdentityReq.toObject(
+      opt_includeInstance,
+      this
+    );
+  };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.CreateDeviceIdentityReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.CreateDeviceIdentityReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {};
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityReq}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.CreateDeviceIdentityReq.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.CreateDeviceIdentityReq;
-  return proto.edgeagentapis.v1.CreateDeviceIdentityReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.CreateDeviceIdentityReq();
+  return proto.edgeagentapis.v1.CreateDeviceIdentityReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -4012,32 +4369,35 @@ proto.edgeagentapis.v1.CreateDeviceIdentityReq.deserializeBinary = function(byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityReq}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.CreateDeviceIdentityReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.CreateDeviceIdentityReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.CreateDeviceIdentityReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -4046,65 +4406,73 @@ proto.edgeagentapis.v1.CreateDeviceIdentityReq.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityReq.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.CreateDeviceIdentityRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.CreateDeviceIdentityRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.CreateDeviceIdentityRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.CreateDeviceIdentityRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    did: jspb.Message.getFieldWithDefault(msg, 1, "")
+proto.edgeagentapis.v1.CreateDeviceIdentityReq.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.CreateDeviceIdentityRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.CreateDeviceIdentityRes.toObject(
+      opt_includeInstance,
+      this
+    );
+  };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.CreateDeviceIdentityRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.CreateDeviceIdentityRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        did: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityRes}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.CreateDeviceIdentityRes.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.CreateDeviceIdentityRes;
-  return proto.edgeagentapis.v1.CreateDeviceIdentityRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.CreateDeviceIdentityRes();
+  return proto.edgeagentapis.v1.CreateDeviceIdentityRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -4113,36 +4481,39 @@ proto.edgeagentapis.v1.CreateDeviceIdentityRes.deserializeBinary = function(byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityRes}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.CreateDeviceIdentityRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.CreateDeviceIdentityRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.CreateDeviceIdentityRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -4151,90 +4522,95 @@ proto.edgeagentapis.v1.CreateDeviceIdentityRes.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityRes.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getDid();
-  if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityRes.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getDid();
+    if (f.length > 0) {
+      writer.writeString(1, f);
+    }
+  };
 
 /**
  * optional string did = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityRes.prototype.getDid = function() {
+proto.edgeagentapis.v1.CreateDeviceIdentityRes.prototype.getDid = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityRes} returns this
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityRes.prototype.setDid = function(value) {
+proto.edgeagentapis.v1.CreateDeviceIdentityRes.prototype.setDid = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.DeleteDeviceIdentityReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.DeleteDeviceIdentityReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.DeleteDeviceIdentityReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.DeleteDeviceIdentityReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    did: jspb.Message.getFieldWithDefault(msg, 1, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.DeleteDeviceIdentityReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.DeleteDeviceIdentityReq.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.DeleteDeviceIdentityReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.DeleteDeviceIdentityReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        did: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.DeleteDeviceIdentityReq}
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.DeleteDeviceIdentityReq.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.DeleteDeviceIdentityReq;
-  return proto.edgeagentapis.v1.DeleteDeviceIdentityReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.DeleteDeviceIdentityReq();
+  return proto.edgeagentapis.v1.DeleteDeviceIdentityReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -4243,36 +4619,39 @@ proto.edgeagentapis.v1.DeleteDeviceIdentityReq.deserializeBinary = function(byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.DeleteDeviceIdentityReq}
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.DeleteDeviceIdentityReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.DeleteDeviceIdentityReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.DeleteDeviceIdentityReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.DeleteDeviceIdentityReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -4281,90 +4660,95 @@ proto.edgeagentapis.v1.DeleteDeviceIdentityReq.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityReq.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getDid();
-  if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.DeleteDeviceIdentityReq.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getDid();
+    if (f.length > 0) {
+      writer.writeString(1, f);
+    }
+  };
 
 /**
  * optional string did = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityReq.prototype.getDid = function() {
+proto.edgeagentapis.v1.DeleteDeviceIdentityReq.prototype.getDid = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.DeleteDeviceIdentityReq} returns this
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityReq.prototype.setDid = function(value) {
+proto.edgeagentapis.v1.DeleteDeviceIdentityReq.prototype.setDid = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.DeleteDeviceIdentityRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.DeleteDeviceIdentityRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.DeleteDeviceIdentityRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.DeleteDeviceIdentityRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.DeleteDeviceIdentityRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.DeleteDeviceIdentityRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.DeleteDeviceIdentityRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.DeleteDeviceIdentityRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.DeleteDeviceIdentityRes}
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.DeleteDeviceIdentityRes.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.DeleteDeviceIdentityRes;
-  return proto.edgeagentapis.v1.DeleteDeviceIdentityRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.DeleteDeviceIdentityRes();
+  return proto.edgeagentapis.v1.DeleteDeviceIdentityRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -4373,36 +4757,39 @@ proto.edgeagentapis.v1.DeleteDeviceIdentityRes.deserializeBinary = function(byte
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.DeleteDeviceIdentityRes}
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.DeleteDeviceIdentityRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {boolean} */ (reader.readBool());
+          msg.setResult(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setResult(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.DeleteDeviceIdentityRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.DeleteDeviceIdentityRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.DeleteDeviceIdentityRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -4411,90 +4798,98 @@ proto.edgeagentapis.v1.DeleteDeviceIdentityRes.prototype.serializeBinary = funct
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityRes.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getResult();
-  if (f) {
-    writer.writeBool(
-      1,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.DeleteDeviceIdentityRes.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getResult();
+    if (f) {
+      writer.writeBool(1, f);
+    }
+  };
 
 /**
  * optional bool result = 1;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityRes.prototype.getResult = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 1, false));
-};
-
+proto.edgeagentapis.v1.DeleteDeviceIdentityRes.prototype.getResult =
+  function () {
+    return /** @type {boolean} */ (
+      jspb.Message.getBooleanFieldWithDefault(this, 1, false)
+    );
+  };
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.DeleteDeviceIdentityRes} returns this
  */
-proto.edgeagentapis.v1.DeleteDeviceIdentityRes.prototype.setResult = function(value) {
+proto.edgeagentapis.v1.DeleteDeviceIdentityRes.prototype.setResult = function (
+  value
+) {
   return jspb.Message.setProto3BooleanField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.GetDeviceIdentityReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.GetDeviceIdentityReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.GetDeviceIdentityReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.GetDeviceIdentityReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    did: jspb.Message.getFieldWithDefault(msg, 1, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.GetDeviceIdentityReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.GetDeviceIdentityReq.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.GetDeviceIdentityReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.GetDeviceIdentityReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        did: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.GetDeviceIdentityReq}
  */
-proto.edgeagentapis.v1.GetDeviceIdentityReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.GetDeviceIdentityReq.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.GetDeviceIdentityReq;
-  return proto.edgeagentapis.v1.GetDeviceIdentityReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.GetDeviceIdentityReq();
+  return proto.edgeagentapis.v1.GetDeviceIdentityReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -4503,36 +4898,39 @@ proto.edgeagentapis.v1.GetDeviceIdentityReq.deserializeBinary = function(bytes) 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.GetDeviceIdentityReq}
  */
-proto.edgeagentapis.v1.GetDeviceIdentityReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.GetDeviceIdentityReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.GetDeviceIdentityReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.GetDeviceIdentityReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.GetDeviceIdentityReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.GetDeviceIdentityReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -4541,90 +4939,97 @@ proto.edgeagentapis.v1.GetDeviceIdentityReq.prototype.serializeBinary = function
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.GetDeviceIdentityReq.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.GetDeviceIdentityReq.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getDid();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
 };
-
 
 /**
  * optional string did = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.GetDeviceIdentityReq.prototype.getDid = function() {
+proto.edgeagentapis.v1.GetDeviceIdentityReq.prototype.getDid = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.GetDeviceIdentityReq} returns this
  */
-proto.edgeagentapis.v1.GetDeviceIdentityReq.prototype.setDid = function(value) {
+proto.edgeagentapis.v1.GetDeviceIdentityReq.prototype.setDid = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.GetDeviceIdentityRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.GetDeviceIdentityRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.GetDeviceIdentityRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.GetDeviceIdentityRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    did: jspb.Message.getFieldWithDefault(msg, 1, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.GetDeviceIdentityRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.GetDeviceIdentityRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.GetDeviceIdentityRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.GetDeviceIdentityRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        did: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.GetDeviceIdentityRes}
  */
-proto.edgeagentapis.v1.GetDeviceIdentityRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.GetDeviceIdentityRes.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.GetDeviceIdentityRes;
-  return proto.edgeagentapis.v1.GetDeviceIdentityRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.GetDeviceIdentityRes();
+  return proto.edgeagentapis.v1.GetDeviceIdentityRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -4633,36 +5038,39 @@ proto.edgeagentapis.v1.GetDeviceIdentityRes.deserializeBinary = function(bytes) 
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.GetDeviceIdentityRes}
  */
-proto.edgeagentapis.v1.GetDeviceIdentityRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.GetDeviceIdentityRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.GetDeviceIdentityRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.GetDeviceIdentityRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.GetDeviceIdentityRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.GetDeviceIdentityRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -4671,90 +5079,95 @@ proto.edgeagentapis.v1.GetDeviceIdentityRes.prototype.serializeBinary = function
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.GetDeviceIdentityRes.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.GetDeviceIdentityRes.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getDid();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
 };
-
 
 /**
  * optional string did = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.GetDeviceIdentityRes.prototype.getDid = function() {
+proto.edgeagentapis.v1.GetDeviceIdentityRes.prototype.getDid = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.GetDeviceIdentityRes} returns this
  */
-proto.edgeagentapis.v1.GetDeviceIdentityRes.prototype.setDid = function(value) {
+proto.edgeagentapis.v1.GetDeviceIdentityRes.prototype.setDid = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.toObject(opt_includeInstance, this);
-};
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        agentversion: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
 
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    agentversion: jspb.Message.getFieldWithDefault(msg, 1, "")
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
   };
-
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
 }
-
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes}
  */
-proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.deserializeBinary = function(bytes) {
-  var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes;
-  return proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.deserializeBinaryFromReader(msg, reader);
-};
-
+proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.deserializeBinary =
+  function (bytes) {
+    var reader = new jspb.BinaryReader(bytes);
+    var msg = new proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes();
+    return proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.deserializeBinaryFromReader(
+      msg,
+      reader
+    );
+  };
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -4763,36 +5176,39 @@ proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.deserializeBinary = function
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes}
  */
-proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setAgentversion(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setAgentversion(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -4801,92 +5217,98 @@ proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.prototype.serializeBinary = 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getAgentversion();
-  if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getAgentversion();
+    if (f.length > 0) {
+      writer.writeString(1, f);
+    }
+  };
 
 /**
  * optional string agentVersion = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.prototype.getAgentversion = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
-};
-
+proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.prototype.getAgentversion =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 1, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes} returns this
  */
-proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.prototype.setAgentversion = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.RegisterDeviceIdentityReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.RegisterDeviceIdentityReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    did: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    unixtime: jspb.Message.getFieldWithDefault(msg, 2, 0),
-    devicename: jspb.Message.getFieldWithDefault(msg, 3, "")
+proto.edgeagentapis.v1.GetScuridEdgeAgentVersionRes.prototype.setAgentversion =
+  function (value) {
+    return jspb.Message.setProto3StringField(this, 1, value);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.RegisterDeviceIdentityReq.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.RegisterDeviceIdentityReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.RegisterDeviceIdentityReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        did: jspb.Message.getFieldWithDefault(msg, 1, ""),
+        unixtime: jspb.Message.getFieldWithDefault(msg, 2, 0),
+        devicename: jspb.Message.getFieldWithDefault(msg, 3, ""),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.RegisterDeviceIdentityReq}
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.RegisterDeviceIdentityReq;
-  return proto.edgeagentapis.v1.RegisterDeviceIdentityReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.RegisterDeviceIdentityReq();
+  return proto.edgeagentapis.v1.RegisterDeviceIdentityReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -4895,44 +5317,47 @@ proto.edgeagentapis.v1.RegisterDeviceIdentityReq.deserializeBinary = function(by
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.RegisterDeviceIdentityReq}
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        case 2:
+          var value = /** @type {number} */ (reader.readInt64());
+          msg.setUnixtime(value);
+          break;
+        case 3:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDevicename(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    case 2:
-      var value = /** @type {number} */ (reader.readInt64());
-      msg.setUnixtime(value);
-      break;
-    case 3:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDevicename(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.RegisterDeviceIdentityReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.RegisterDeviceIdentityReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -4941,140 +5366,143 @@ proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.serializeBinary = fun
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getDid();
-  if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
-  }
-  f = message.getUnixtime();
-  if (f !== 0) {
-    writer.writeInt64(
-      2,
-      f
-    );
-  }
-  f = message.getDevicename();
-  if (f.length > 0) {
-    writer.writeString(
-      3,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getDid();
+    if (f.length > 0) {
+      writer.writeString(1, f);
+    }
+    f = message.getUnixtime();
+    if (f !== 0) {
+      writer.writeInt64(2, f);
+    }
+    f = message.getDevicename();
+    if (f.length > 0) {
+      writer.writeString(3, f);
+    }
+  };
 
 /**
  * optional string did = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.getDid = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
-};
-
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.getDid =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 1, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.RegisterDeviceIdentityReq} returns this
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.setDid = function(value) {
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.setDid = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
-
 
 /**
  * optional int64 unixTime = 2;
  * @return {number}
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.getUnixtime = function() {
-  return /** @type {number} */ (jspb.Message.getFieldWithDefault(this, 2, 0));
-};
-
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.getUnixtime =
+  function () {
+    return /** @type {number} */ (jspb.Message.getFieldWithDefault(this, 2, 0));
+  };
 
 /**
  * @param {number} value
  * @return {!proto.edgeagentapis.v1.RegisterDeviceIdentityReq} returns this
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.setUnixtime = function(value) {
-  return jspb.Message.setProto3IntField(this, 2, value);
-};
-
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.setUnixtime =
+  function (value) {
+    return jspb.Message.setProto3IntField(this, 2, value);
+  };
 
 /**
  * optional string deviceName = 3;
  * @return {string}
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.getDevicename = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
-};
-
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.getDevicename =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 3, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.RegisterDeviceIdentityReq} returns this
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.setDevicename = function(value) {
-  return jspb.Message.setProto3StringField(this, 3, value);
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.RegisterDeviceIdentityRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.RegisterDeviceIdentityRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.RegisterDeviceIdentityRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.RegisterDeviceIdentityRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false)
+proto.edgeagentapis.v1.RegisterDeviceIdentityReq.prototype.setDevicename =
+  function (value) {
+    return jspb.Message.setProto3StringField(this, 3, value);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.RegisterDeviceIdentityRes.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.RegisterDeviceIdentityRes.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.RegisterDeviceIdentityRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.RegisterDeviceIdentityRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.RegisterDeviceIdentityRes}
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.RegisterDeviceIdentityRes.deserializeBinary = function (
+  bytes
+) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.RegisterDeviceIdentityRes;
-  return proto.edgeagentapis.v1.RegisterDeviceIdentityRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.RegisterDeviceIdentityRes();
+  return proto.edgeagentapis.v1.RegisterDeviceIdentityRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -5083,36 +5511,39 @@ proto.edgeagentapis.v1.RegisterDeviceIdentityRes.deserializeBinary = function(by
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.RegisterDeviceIdentityRes}
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.RegisterDeviceIdentityRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {boolean} */ (reader.readBool());
+          msg.setResult(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setResult(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.RegisterDeviceIdentityRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.RegisterDeviceIdentityRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.RegisterDeviceIdentityRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -5121,91 +5552,96 @@ proto.edgeagentapis.v1.RegisterDeviceIdentityRes.prototype.serializeBinary = fun
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityRes.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getResult();
-  if (f) {
-    writer.writeBool(
-      1,
-      f
-    );
-  }
-};
-
+proto.edgeagentapis.v1.RegisterDeviceIdentityRes.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getResult();
+    if (f) {
+      writer.writeBool(1, f);
+    }
+  };
 
 /**
  * optional bool result = 1;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityRes.prototype.getResult = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 1, false));
-};
-
+proto.edgeagentapis.v1.RegisterDeviceIdentityRes.prototype.getResult =
+  function () {
+    return /** @type {boolean} */ (
+      jspb.Message.getBooleanFieldWithDefault(this, 1, false)
+    );
+  };
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.RegisterDeviceIdentityRes} returns this
  */
-proto.edgeagentapis.v1.RegisterDeviceIdentityRes.prototype.setResult = function(value) {
-  return jspb.Message.setProto3BooleanField(this, 1, value);
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.ArtifactHash.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.ArtifactHash.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.ArtifactHash} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.ArtifactHash.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    filename: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    filehash: jspb.Message.getFieldWithDefault(msg, 2, "")
+proto.edgeagentapis.v1.RegisterDeviceIdentityRes.prototype.setResult =
+  function (value) {
+    return jspb.Message.setProto3BooleanField(this, 1, value);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.ArtifactHash.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.ArtifactHash.toObject(
+      opt_includeInstance,
+      this
+    );
+  };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.ArtifactHash} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.ArtifactHash.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        filename: jspb.Message.getFieldWithDefault(msg, 1, ""),
+        filehash: jspb.Message.getFieldWithDefault(msg, 2, ""),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.ArtifactHash}
  */
-proto.edgeagentapis.v1.ArtifactHash.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.ArtifactHash.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.ArtifactHash;
-  return proto.edgeagentapis.v1.ArtifactHash.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.ArtifactHash();
+  return proto.edgeagentapis.v1.ArtifactHash.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -5214,40 +5650,41 @@ proto.edgeagentapis.v1.ArtifactHash.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.ArtifactHash}
  */
-proto.edgeagentapis.v1.ArtifactHash.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.ArtifactHash.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setFilename(value);
-      break;
-    case 2:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setFilehash(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setFilename(value);
+        break;
+      case 2:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setFilehash(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.ArtifactHash.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.ArtifactHash.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.ArtifactHash.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -5256,130 +5693,136 @@ proto.edgeagentapis.v1.ArtifactHash.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.ArtifactHash.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.ArtifactHash.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getFilename();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
   f = message.getFilehash();
   if (f.length > 0) {
-    writer.writeString(
-      2,
-      f
-    );
+    writer.writeString(2, f);
   }
 };
-
 
 /**
  * optional string fileName = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.ArtifactHash.prototype.getFilename = function() {
+proto.edgeagentapis.v1.ArtifactHash.prototype.getFilename = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.ArtifactHash} returns this
  */
-proto.edgeagentapis.v1.ArtifactHash.prototype.setFilename = function(value) {
+proto.edgeagentapis.v1.ArtifactHash.prototype.setFilename = function (value) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
-
 
 /**
  * optional string fileHash = 2;
  * @return {string}
  */
-proto.edgeagentapis.v1.ArtifactHash.prototype.getFilehash = function() {
+proto.edgeagentapis.v1.ArtifactHash.prototype.getFilehash = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.ArtifactHash} returns this
  */
-proto.edgeagentapis.v1.ArtifactHash.prototype.setFilehash = function(value) {
+proto.edgeagentapis.v1.ArtifactHash.prototype.setFilehash = function (value) {
   return jspb.Message.setProto3StringField(this, 2, value);
 };
-
-
 
 /**
  * List of repeated fields within this message type.
  * @private {!Array<number>}
  * @const
  */
-proto.edgeagentapis.v1.DownloadFilesReq.repeatedFields_ = [5,6];
-
-
+proto.edgeagentapis.v1.DownloadFilesReq.repeatedFields_ = [5, 6];
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.DownloadFilesReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.DownloadFilesReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.DownloadFilesReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    identity: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    path: jspb.Message.getFieldWithDefault(msg, 2, ""),
-    autocreatedir: jspb.Message.getBooleanFieldWithDefault(msg, 3, false),
-    enablestaging: jspb.Message.getBooleanFieldWithDefault(msg, 4, false),
-    artifacthashonagentList: jspb.Message.toObjectList(msg.getArtifacthashonagentList(),
-    proto.edgeagentapis.v1.ArtifactHash.toObject, includeInstance),
-    artifacthashonserverList: jspb.Message.toObjectList(msg.getArtifacthashonserverList(),
-    proto.edgeagentapis.v1.ArtifactHash.toObject, includeInstance),
-    offsetMap: (f = msg.getOffsetMap()) ? f.toObject(includeInstance, undefined) : []
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.DownloadFilesReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.DownloadFilesReq.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.DownloadFilesReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.DownloadFilesReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        identity: jspb.Message.getFieldWithDefault(msg, 1, ""),
+        path: jspb.Message.getFieldWithDefault(msg, 2, ""),
+        autocreatedir: jspb.Message.getBooleanFieldWithDefault(msg, 3, false),
+        enablestaging: jspb.Message.getBooleanFieldWithDefault(msg, 4, false),
+        artifacthashonagentList: jspb.Message.toObjectList(
+          msg.getArtifacthashonagentList(),
+          proto.edgeagentapis.v1.ArtifactHash.toObject,
+          includeInstance
+        ),
+        artifacthashonserverList: jspb.Message.toObjectList(
+          msg.getArtifacthashonserverList(),
+          proto.edgeagentapis.v1.ArtifactHash.toObject,
+          includeInstance
+        ),
+        offsetMap: (f = msg.getOffsetMap())
+          ? f.toObject(includeInstance, undefined)
+          : [],
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.DownloadFilesReq.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.DownloadFilesReq;
-  return proto.edgeagentapis.v1.DownloadFilesReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.DownloadFilesReq();
+  return proto.edgeagentapis.v1.DownloadFilesReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -5388,64 +5831,83 @@ proto.edgeagentapis.v1.DownloadFilesReq.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.DownloadFilesReq.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setIdentity(value);
-      break;
-    case 2:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setPath(value);
-      break;
-    case 3:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setAutocreatedir(value);
-      break;
-    case 4:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setEnablestaging(value);
-      break;
-    case 5:
-      var value = new proto.edgeagentapis.v1.ArtifactHash;
-      reader.readMessage(value,proto.edgeagentapis.v1.ArtifactHash.deserializeBinaryFromReader);
-      msg.addArtifacthashonagent(value);
-      break;
-    case 6:
-      var value = new proto.edgeagentapis.v1.ArtifactHash;
-      reader.readMessage(value,proto.edgeagentapis.v1.ArtifactHash.deserializeBinaryFromReader);
-      msg.addArtifacthashonserver(value);
-      break;
-    case 7:
-      var value = msg.getOffsetMap();
-      reader.readMessage(value, function(message, reader) {
-        jspb.Map.deserializeBinary(message, reader, jspb.BinaryReader.prototype.readString, jspb.BinaryReader.prototype.readInt64, null, "", 0);
-         });
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setIdentity(value);
+        break;
+      case 2:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setPath(value);
+        break;
+      case 3:
+        var value = /** @type {boolean} */ (reader.readBool());
+        msg.setAutocreatedir(value);
+        break;
+      case 4:
+        var value = /** @type {boolean} */ (reader.readBool());
+        msg.setEnablestaging(value);
+        break;
+      case 5:
+        var value = new proto.edgeagentapis.v1.ArtifactHash();
+        reader.readMessage(
+          value,
+          proto.edgeagentapis.v1.ArtifactHash.deserializeBinaryFromReader
+        );
+        msg.addArtifacthashonagent(value);
+        break;
+      case 6:
+        var value = new proto.edgeagentapis.v1.ArtifactHash();
+        reader.readMessage(
+          value,
+          proto.edgeagentapis.v1.ArtifactHash.deserializeBinaryFromReader
+        );
+        msg.addArtifacthashonserver(value);
+        break;
+      case 7:
+        var value = msg.getOffsetMap();
+        reader.readMessage(value, function (message, reader) {
+          jspb.Map.deserializeBinary(
+            message,
+            reader,
+            jspb.BinaryReader.prototype.readString,
+            jspb.BinaryReader.prototype.readInt64,
+            null,
+            "",
+            0
+          );
+        });
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.DownloadFilesReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.DownloadFilesReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -5454,35 +5916,26 @@ proto.edgeagentapis.v1.DownloadFilesReq.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.DownloadFilesReq.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.DownloadFilesReq.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getIdentity();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
   f = message.getPath();
   if (f.length > 0) {
-    writer.writeString(
-      2,
-      f
-    );
+    writer.writeString(2, f);
   }
   f = message.getAutocreatedir();
   if (f) {
-    writer.writeBool(
-      3,
-      f
-    );
+    writer.writeBool(3, f);
   }
   f = message.getEnablestaging();
   if (f) {
-    writer.writeBool(
-      4,
-      f
-    );
+    writer.writeBool(4, f);
   }
   f = message.getArtifacthashonagentList();
   if (f.length > 0) {
@@ -5502,158 +5955,188 @@ proto.edgeagentapis.v1.DownloadFilesReq.serializeBinaryToWriter = function(messa
   }
   f = message.getOffsetMap(true);
   if (f && f.getLength() > 0) {
-    f.serializeBinary(7, writer, jspb.BinaryWriter.prototype.writeString, jspb.BinaryWriter.prototype.writeInt64);
+    f.serializeBinary(
+      7,
+      writer,
+      jspb.BinaryWriter.prototype.writeString,
+      jspb.BinaryWriter.prototype.writeInt64
+    );
   }
 };
-
 
 /**
  * optional string identity = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.getIdentity = function() {
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.getIdentity = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq} returns this
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.setIdentity = function(value) {
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.setIdentity = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
-
 
 /**
  * optional string path = 2;
  * @return {string}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.getPath = function() {
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.getPath = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq} returns this
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.setPath = function(value) {
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.setPath = function (value) {
   return jspb.Message.setProto3StringField(this, 2, value);
 };
-
 
 /**
  * optional bool autoCreateDir = 3;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.getAutocreatedir = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 3, false));
-};
-
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.getAutocreatedir =
+  function () {
+    return /** @type {boolean} */ (
+      jspb.Message.getBooleanFieldWithDefault(this, 3, false)
+    );
+  };
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq} returns this
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.setAutocreatedir = function(value) {
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.setAutocreatedir = function (
+  value
+) {
   return jspb.Message.setProto3BooleanField(this, 3, value);
 };
-
 
 /**
  * optional bool enableStaging = 4;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.getEnablestaging = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 4, false));
-};
-
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.getEnablestaging =
+  function () {
+    return /** @type {boolean} */ (
+      jspb.Message.getBooleanFieldWithDefault(this, 4, false)
+    );
+  };
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq} returns this
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.setEnablestaging = function(value) {
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.setEnablestaging = function (
+  value
+) {
   return jspb.Message.setProto3BooleanField(this, 4, value);
 };
-
 
 /**
  * repeated ArtifactHash artifactHashOnAgent = 5;
  * @return {!Array<!proto.edgeagentapis.v1.ArtifactHash>}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.getArtifacthashonagentList = function() {
-  return /** @type{!Array<!proto.edgeagentapis.v1.ArtifactHash>} */ (
-    jspb.Message.getRepeatedWrapperField(this, proto.edgeagentapis.v1.ArtifactHash, 5));
-};
-
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.getArtifacthashonagentList =
+  function () {
+    return /** @type{!Array<!proto.edgeagentapis.v1.ArtifactHash>} */ (
+      jspb.Message.getRepeatedWrapperField(
+        this,
+        proto.edgeagentapis.v1.ArtifactHash,
+        5
+      )
+    );
+  };
 
 /**
  * @param {!Array<!proto.edgeagentapis.v1.ArtifactHash>} value
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq} returns this
-*/
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.setArtifacthashonagentList = function(value) {
-  return jspb.Message.setRepeatedWrapperField(this, 5, value);
-};
-
+ */
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.setArtifacthashonagentList =
+  function (value) {
+    return jspb.Message.setRepeatedWrapperField(this, 5, value);
+  };
 
 /**
  * @param {!proto.edgeagentapis.v1.ArtifactHash=} opt_value
  * @param {number=} opt_index
  * @return {!proto.edgeagentapis.v1.ArtifactHash}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.addArtifacthashonagent = function(opt_value, opt_index) {
-  return jspb.Message.addToRepeatedWrapperField(this, 5, opt_value, proto.edgeagentapis.v1.ArtifactHash, opt_index);
-};
-
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.addArtifacthashonagent =
+  function (opt_value, opt_index) {
+    return jspb.Message.addToRepeatedWrapperField(
+      this,
+      5,
+      opt_value,
+      proto.edgeagentapis.v1.ArtifactHash,
+      opt_index
+    );
+  };
 
 /**
  * Clears the list making it empty but non-null.
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq} returns this
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.clearArtifacthashonagentList = function() {
-  return this.setArtifacthashonagentList([]);
-};
-
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.clearArtifacthashonagentList =
+  function () {
+    return this.setArtifacthashonagentList([]);
+  };
 
 /**
  * repeated ArtifactHash artifactHashOnServer = 6;
  * @return {!Array<!proto.edgeagentapis.v1.ArtifactHash>}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.getArtifacthashonserverList = function() {
-  return /** @type{!Array<!proto.edgeagentapis.v1.ArtifactHash>} */ (
-    jspb.Message.getRepeatedWrapperField(this, proto.edgeagentapis.v1.ArtifactHash, 6));
-};
-
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.getArtifacthashonserverList =
+  function () {
+    return /** @type{!Array<!proto.edgeagentapis.v1.ArtifactHash>} */ (
+      jspb.Message.getRepeatedWrapperField(
+        this,
+        proto.edgeagentapis.v1.ArtifactHash,
+        6
+      )
+    );
+  };
 
 /**
  * @param {!Array<!proto.edgeagentapis.v1.ArtifactHash>} value
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq} returns this
-*/
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.setArtifacthashonserverList = function(value) {
-  return jspb.Message.setRepeatedWrapperField(this, 6, value);
-};
-
+ */
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.setArtifacthashonserverList =
+  function (value) {
+    return jspb.Message.setRepeatedWrapperField(this, 6, value);
+  };
 
 /**
  * @param {!proto.edgeagentapis.v1.ArtifactHash=} opt_value
  * @param {number=} opt_index
  * @return {!proto.edgeagentapis.v1.ArtifactHash}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.addArtifacthashonserver = function(opt_value, opt_index) {
-  return jspb.Message.addToRepeatedWrapperField(this, 6, opt_value, proto.edgeagentapis.v1.ArtifactHash, opt_index);
-};
-
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.addArtifacthashonserver =
+  function (opt_value, opt_index) {
+    return jspb.Message.addToRepeatedWrapperField(
+      this,
+      6,
+      opt_value,
+      proto.edgeagentapis.v1.ArtifactHash,
+      opt_index
+    );
+  };
 
 /**
  * Clears the list making it empty but non-null.
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq} returns this
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.clearArtifacthashonserverList = function() {
-  return this.setArtifacthashonserverList([]);
-};
-
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.clearArtifacthashonserverList =
+  function () {
+    return this.setArtifacthashonserverList([]);
+  };
 
 /**
  * map<string, int64> offset = 7;
@@ -5661,76 +6144,83 @@ proto.edgeagentapis.v1.DownloadFilesReq.prototype.clearArtifacthashonserverList 
  * empty, instead returning `undefined`
  * @return {!jspb.Map<string,number>}
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.getOffsetMap = function(opt_noLazyCreate) {
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.getOffsetMap = function (
+  opt_noLazyCreate
+) {
   return /** @type {!jspb.Map<string,number>} */ (
-      jspb.Message.getMapField(this, 7, opt_noLazyCreate,
-      null));
+    jspb.Message.getMapField(this, 7, opt_noLazyCreate, null)
+  );
 };
-
 
 /**
  * Clears values from the map. The map will be non-null.
  * @return {!proto.edgeagentapis.v1.DownloadFilesReq} returns this
  */
-proto.edgeagentapis.v1.DownloadFilesReq.prototype.clearOffsetMap = function() {
+proto.edgeagentapis.v1.DownloadFilesReq.prototype.clearOffsetMap = function () {
   this.getOffsetMap().clear();
-  return this;};
-
-
-
-
+  return this;
+};
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.DownloadFilesRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.DownloadFilesRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.DownloadFilesRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.DownloadFilesRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.DownloadFilesRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.DownloadFilesRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.DownloadFilesRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.DownloadFilesRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.DownloadFilesRes}
  */
-proto.edgeagentapis.v1.DownloadFilesRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.DownloadFilesRes.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.DownloadFilesRes;
-  return proto.edgeagentapis.v1.DownloadFilesRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.DownloadFilesRes();
+  return proto.edgeagentapis.v1.DownloadFilesRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -5739,36 +6229,41 @@ proto.edgeagentapis.v1.DownloadFilesRes.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.DownloadFilesRes}
  */
-proto.edgeagentapis.v1.DownloadFilesRes.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.DownloadFilesRes.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setResult(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {boolean} */ (reader.readBool());
+        msg.setResult(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.DownloadFilesRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.DownloadFilesRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.DownloadFilesRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.DownloadFilesRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -5777,91 +6272,96 @@ proto.edgeagentapis.v1.DownloadFilesRes.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.DownloadFilesRes.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.DownloadFilesRes.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getResult();
   if (f) {
-    writer.writeBool(
-      1,
-      f
-    );
+    writer.writeBool(1, f);
   }
 };
-
 
 /**
  * optional bool result = 1;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.DownloadFilesRes.prototype.getResult = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 1, false));
+proto.edgeagentapis.v1.DownloadFilesRes.prototype.getResult = function () {
+  return /** @type {boolean} */ (
+    jspb.Message.getBooleanFieldWithDefault(this, 1, false)
+  );
 };
-
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.DownloadFilesRes} returns this
  */
-proto.edgeagentapis.v1.DownloadFilesRes.prototype.setResult = function(value) {
+proto.edgeagentapis.v1.DownloadFilesRes.prototype.setResult = function (value) {
   return jspb.Message.setProto3BooleanField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.SendDeviceDataReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.SendDeviceDataReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.SendDeviceDataReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.SendDeviceDataReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    identity: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    devicedata: jspb.Message.getFieldWithDefault(msg, 2, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.SendDeviceDataReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.SendDeviceDataReq.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.SendDeviceDataReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.SendDeviceDataReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        identity: jspb.Message.getFieldWithDefault(msg, 1, ""),
+        devicedata: jspb.Message.getFieldWithDefault(msg, 2, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.SendDeviceDataReq}
  */
-proto.edgeagentapis.v1.SendDeviceDataReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.SendDeviceDataReq.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.SendDeviceDataReq;
-  return proto.edgeagentapis.v1.SendDeviceDataReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.SendDeviceDataReq();
+  return proto.edgeagentapis.v1.SendDeviceDataReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -5870,40 +6370,43 @@ proto.edgeagentapis.v1.SendDeviceDataReq.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.SendDeviceDataReq}
  */
-proto.edgeagentapis.v1.SendDeviceDataReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.SendDeviceDataReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setIdentity(value);
+          break;
+        case 2:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDevicedata(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setIdentity(value);
-      break;
-    case 2:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDevicedata(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.SendDeviceDataReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.SendDeviceDataReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.SendDeviceDataReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.SendDeviceDataReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -5912,115 +6415,117 @@ proto.edgeagentapis.v1.SendDeviceDataReq.prototype.serializeBinary = function() 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.SendDeviceDataReq.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.SendDeviceDataReq.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getIdentity();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
   f = message.getDevicedata();
   if (f.length > 0) {
-    writer.writeString(
-      2,
-      f
-    );
+    writer.writeString(2, f);
   }
 };
-
 
 /**
  * optional string identity = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.SendDeviceDataReq.prototype.getIdentity = function() {
+proto.edgeagentapis.v1.SendDeviceDataReq.prototype.getIdentity = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.SendDeviceDataReq} returns this
  */
-proto.edgeagentapis.v1.SendDeviceDataReq.prototype.setIdentity = function(value) {
+proto.edgeagentapis.v1.SendDeviceDataReq.prototype.setIdentity = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
-
 
 /**
  * optional string deviceData = 2;
  * @return {string}
  */
-proto.edgeagentapis.v1.SendDeviceDataReq.prototype.getDevicedata = function() {
+proto.edgeagentapis.v1.SendDeviceDataReq.prototype.getDevicedata = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.SendDeviceDataReq} returns this
  */
-proto.edgeagentapis.v1.SendDeviceDataReq.prototype.setDevicedata = function(value) {
+proto.edgeagentapis.v1.SendDeviceDataReq.prototype.setDevicedata = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 2, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.SendDeviceDataRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.SendDeviceDataRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.SendDeviceDataRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.SendDeviceDataRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.SendDeviceDataRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.SendDeviceDataRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.SendDeviceDataRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.SendDeviceDataRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.SendDeviceDataRes}
  */
-proto.edgeagentapis.v1.SendDeviceDataRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.SendDeviceDataRes.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.SendDeviceDataRes;
-  return proto.edgeagentapis.v1.SendDeviceDataRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.SendDeviceDataRes();
+  return proto.edgeagentapis.v1.SendDeviceDataRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -6029,36 +6534,39 @@ proto.edgeagentapis.v1.SendDeviceDataRes.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.SendDeviceDataRes}
  */
-proto.edgeagentapis.v1.SendDeviceDataRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.SendDeviceDataRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {boolean} */ (reader.readBool());
+          msg.setResult(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setResult(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.SendDeviceDataRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.SendDeviceDataRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.SendDeviceDataRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.SendDeviceDataRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -6067,36 +6575,36 @@ proto.edgeagentapis.v1.SendDeviceDataRes.prototype.serializeBinary = function() 
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.SendDeviceDataRes.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.SendDeviceDataRes.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getResult();
   if (f) {
-    writer.writeBool(
-      1,
-      f
-    );
+    writer.writeBool(1, f);
   }
 };
-
 
 /**
  * optional bool result = 1;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.SendDeviceDataRes.prototype.getResult = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 1, false));
+proto.edgeagentapis.v1.SendDeviceDataRes.prototype.getResult = function () {
+  return /** @type {boolean} */ (
+    jspb.Message.getBooleanFieldWithDefault(this, 1, false)
+  );
 };
-
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.SendDeviceDataRes} returns this
  */
-proto.edgeagentapis.v1.SendDeviceDataRes.prototype.setResult = function(value) {
+proto.edgeagentapis.v1.SendDeviceDataRes.prototype.setResult = function (
+  value
+) {
   return jspb.Message.setProto3BooleanField(this, 1, value);
 };
-
-
 
 /**
  * Oneof group definitions for this message. Each group defines the field
@@ -6106,7 +6614,7 @@ proto.edgeagentapis.v1.SendDeviceDataRes.prototype.setResult = function(value) {
  * @private {!Array<!Array<number>>}
  * @const
  */
-proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_ = [[1,2]];
+proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_ = [[1, 2]];
 
 /**
  * @enum {number}
@@ -6114,70 +6622,84 @@ proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_ = [[1,2]];
 proto.edgeagentapis.v1.UploadFilesReq.DataCase = {
   DATA_NOT_SET: 0,
   INFO: 1,
-  CHUNKDATA: 2
+  CHUNKDATA: 2,
 };
 
 /**
  * @return {proto.edgeagentapis.v1.UploadFilesReq.DataCase}
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.getDataCase = function() {
-  return /** @type {proto.edgeagentapis.v1.UploadFilesReq.DataCase} */(jspb.Message.computeOneofCase(this, proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_[0]));
+proto.edgeagentapis.v1.UploadFilesReq.prototype.getDataCase = function () {
+  return /** @type {proto.edgeagentapis.v1.UploadFilesReq.DataCase} */ (
+    jspb.Message.computeOneofCase(
+      this,
+      proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_[0]
+    )
+  );
 };
-
-
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.UploadFilesReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.UploadFilesReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.UploadFilesReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    info: (f = msg.getInfo()) && proto.edgeagentapis.v1.FileInfo.toObject(includeInstance, f),
-    chunkdata: msg.getChunkdata_asB64()
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.UploadFilesReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.UploadFilesReq.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.UploadFilesReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.UploadFilesReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        info:
+          (f = msg.getInfo()) &&
+          proto.edgeagentapis.v1.FileInfo.toObject(includeInstance, f),
+        chunkdata: msg.getChunkdata_asB64(),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.UploadFilesReq}
  */
-proto.edgeagentapis.v1.UploadFilesReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.UploadFilesReq.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.UploadFilesReq;
-  return proto.edgeagentapis.v1.UploadFilesReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.UploadFilesReq();
+  return proto.edgeagentapis.v1.UploadFilesReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -6186,41 +6708,45 @@ proto.edgeagentapis.v1.UploadFilesReq.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.UploadFilesReq}
  */
-proto.edgeagentapis.v1.UploadFilesReq.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.UploadFilesReq.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = new proto.edgeagentapis.v1.FileInfo;
-      reader.readMessage(value,proto.edgeagentapis.v1.FileInfo.deserializeBinaryFromReader);
-      msg.setInfo(value);
-      break;
-    case 2:
-      var value = /** @type {!Uint8Array} */ (reader.readBytes());
-      msg.setChunkdata(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = new proto.edgeagentapis.v1.FileInfo();
+        reader.readMessage(
+          value,
+          proto.edgeagentapis.v1.FileInfo.deserializeBinaryFromReader
+        );
+        msg.setInfo(value);
+        break;
+      case 2:
+        var value = /** @type {!Uint8Array} */ (reader.readBytes());
+        msg.setChunkdata(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.UploadFilesReq.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.UploadFilesReq.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -6229,7 +6755,10 @@ proto.edgeagentapis.v1.UploadFilesReq.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.UploadFilesReq.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.UploadFilesReq.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getInfo();
   if (f != null) {
@@ -6241,70 +6770,68 @@ proto.edgeagentapis.v1.UploadFilesReq.serializeBinaryToWriter = function(message
   }
   f = /** @type {!(string|Uint8Array)} */ (jspb.Message.getField(message, 2));
   if (f != null) {
-    writer.writeBytes(
-      2,
-      f
-    );
+    writer.writeBytes(2, f);
   }
 };
-
 
 /**
  * optional FileInfo info = 1;
  * @return {?proto.edgeagentapis.v1.FileInfo}
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.getInfo = function() {
+proto.edgeagentapis.v1.UploadFilesReq.prototype.getInfo = function () {
   return /** @type{?proto.edgeagentapis.v1.FileInfo} */ (
-    jspb.Message.getWrapperField(this, proto.edgeagentapis.v1.FileInfo, 1));
+    jspb.Message.getWrapperField(this, proto.edgeagentapis.v1.FileInfo, 1)
+  );
 };
-
 
 /**
  * @param {?proto.edgeagentapis.v1.FileInfo|undefined} value
  * @return {!proto.edgeagentapis.v1.UploadFilesReq} returns this
-*/
-proto.edgeagentapis.v1.UploadFilesReq.prototype.setInfo = function(value) {
-  return jspb.Message.setOneofWrapperField(this, 1, proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_[0], value);
+ */
+proto.edgeagentapis.v1.UploadFilesReq.prototype.setInfo = function (value) {
+  return jspb.Message.setOneofWrapperField(
+    this,
+    1,
+    proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_[0],
+    value
+  );
 };
-
 
 /**
  * Clears the message field making it undefined.
  * @return {!proto.edgeagentapis.v1.UploadFilesReq} returns this
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.clearInfo = function() {
+proto.edgeagentapis.v1.UploadFilesReq.prototype.clearInfo = function () {
   return this.setInfo(undefined);
 };
-
 
 /**
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.hasInfo = function() {
+proto.edgeagentapis.v1.UploadFilesReq.prototype.hasInfo = function () {
   return jspb.Message.getField(this, 1) != null;
 };
-
 
 /**
  * optional bytes chunkData = 2;
  * @return {!(string|Uint8Array)}
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.getChunkdata = function() {
-  return /** @type {!(string|Uint8Array)} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
+proto.edgeagentapis.v1.UploadFilesReq.prototype.getChunkdata = function () {
+  return /** @type {!(string|Uint8Array)} */ (
+    jspb.Message.getFieldWithDefault(this, 2, "")
+  );
 };
-
 
 /**
  * optional bytes chunkData = 2;
  * This is a type-conversion wrapper around `getChunkdata()`
  * @return {string}
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.getChunkdata_asB64 = function() {
-  return /** @type {string} */ (jspb.Message.bytesAsB64(
-      this.getChunkdata()));
-};
-
+proto.edgeagentapis.v1.UploadFilesReq.prototype.getChunkdata_asB64 =
+  function () {
+    return /** @type {string} */ (jspb.Message.bytesAsB64(this.getChunkdata()));
+  };
 
 /**
  * optional bytes chunkData = 2;
@@ -6313,95 +6840,105 @@ proto.edgeagentapis.v1.UploadFilesReq.prototype.getChunkdata_asB64 = function() 
  * This is a type-conversion wrapper around `getChunkdata()`
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.getChunkdata_asU8 = function() {
-  return /** @type {!Uint8Array} */ (jspb.Message.bytesAsU8(
-      this.getChunkdata()));
-};
-
+proto.edgeagentapis.v1.UploadFilesReq.prototype.getChunkdata_asU8 =
+  function () {
+    return /** @type {!Uint8Array} */ (
+      jspb.Message.bytesAsU8(this.getChunkdata())
+    );
+  };
 
 /**
  * @param {!(string|Uint8Array)} value
  * @return {!proto.edgeagentapis.v1.UploadFilesReq} returns this
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.setChunkdata = function(value) {
-  return jspb.Message.setOneofField(this, 2, proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_[0], value);
+proto.edgeagentapis.v1.UploadFilesReq.prototype.setChunkdata = function (
+  value
+) {
+  return jspb.Message.setOneofField(
+    this,
+    2,
+    proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_[0],
+    value
+  );
 };
-
 
 /**
  * Clears the field making it undefined.
  * @return {!proto.edgeagentapis.v1.UploadFilesReq} returns this
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.clearChunkdata = function() {
-  return jspb.Message.setOneofField(this, 2, proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_[0], undefined);
+proto.edgeagentapis.v1.UploadFilesReq.prototype.clearChunkdata = function () {
+  return jspb.Message.setOneofField(
+    this,
+    2,
+    proto.edgeagentapis.v1.UploadFilesReq.oneofGroups_[0],
+    undefined
+  );
 };
-
 
 /**
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.edgeagentapis.v1.UploadFilesReq.prototype.hasChunkdata = function() {
+proto.edgeagentapis.v1.UploadFilesReq.prototype.hasChunkdata = function () {
   return jspb.Message.getField(this, 2) != null;
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.FileInfo.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.FileInfo.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.FileInfo} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.FileInfo.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    deviceidentity: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    fileid: jspb.Message.getFieldWithDefault(msg, 2, ""),
-    filetype: jspb.Message.getFieldWithDefault(msg, 3, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.FileInfo.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.FileInfo.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.FileInfo} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.FileInfo.toObject = function (includeInstance, msg) {
+    var f,
+      obj = {
+        deviceidentity: jspb.Message.getFieldWithDefault(msg, 1, ""),
+        fileid: jspb.Message.getFieldWithDefault(msg, 2, ""),
+        filetype: jspb.Message.getFieldWithDefault(msg, 3, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.FileInfo}
  */
-proto.edgeagentapis.v1.FileInfo.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.FileInfo.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.FileInfo;
-  return proto.edgeagentapis.v1.FileInfo.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.FileInfo();
+  return proto.edgeagentapis.v1.FileInfo.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -6410,44 +6947,45 @@ proto.edgeagentapis.v1.FileInfo.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.FileInfo}
  */
-proto.edgeagentapis.v1.FileInfo.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.FileInfo.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDeviceidentity(value);
-      break;
-    case 2:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setFileid(value);
-      break;
-    case 3:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setFiletype(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setDeviceidentity(value);
+        break;
+      case 2:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setFileid(value);
+        break;
+      case 3:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setFiletype(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.FileInfo.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.FileInfo.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.FileInfo.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -6456,140 +6994,133 @@ proto.edgeagentapis.v1.FileInfo.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.FileInfo.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.FileInfo.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getDeviceidentity();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
   f = message.getFileid();
   if (f.length > 0) {
-    writer.writeString(
-      2,
-      f
-    );
+    writer.writeString(2, f);
   }
   f = message.getFiletype();
   if (f.length > 0) {
-    writer.writeString(
-      3,
-      f
-    );
+    writer.writeString(3, f);
   }
 };
-
 
 /**
  * optional string deviceIdentity = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.FileInfo.prototype.getDeviceidentity = function() {
+proto.edgeagentapis.v1.FileInfo.prototype.getDeviceidentity = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.FileInfo} returns this
  */
-proto.edgeagentapis.v1.FileInfo.prototype.setDeviceidentity = function(value) {
+proto.edgeagentapis.v1.FileInfo.prototype.setDeviceidentity = function (value) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
-
 
 /**
  * optional string fileId = 2;
  * @return {string}
  */
-proto.edgeagentapis.v1.FileInfo.prototype.getFileid = function() {
+proto.edgeagentapis.v1.FileInfo.prototype.getFileid = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.FileInfo} returns this
  */
-proto.edgeagentapis.v1.FileInfo.prototype.setFileid = function(value) {
+proto.edgeagentapis.v1.FileInfo.prototype.setFileid = function (value) {
   return jspb.Message.setProto3StringField(this, 2, value);
 };
-
 
 /**
  * optional string fileType = 3;
  * @return {string}
  */
-proto.edgeagentapis.v1.FileInfo.prototype.getFiletype = function() {
+proto.edgeagentapis.v1.FileInfo.prototype.getFiletype = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.FileInfo} returns this
  */
-proto.edgeagentapis.v1.FileInfo.prototype.setFiletype = function(value) {
+proto.edgeagentapis.v1.FileInfo.prototype.setFiletype = function (value) {
   return jspb.Message.setProto3StringField(this, 3, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.UploadFilesRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.UploadFilesRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.UploadFilesRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.UploadFilesRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.UploadFilesRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.UploadFilesRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.UploadFilesRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.UploadFilesRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        result: jspb.Message.getBooleanFieldWithDefault(msg, 1, false),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.UploadFilesRes}
  */
-proto.edgeagentapis.v1.UploadFilesRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.UploadFilesRes.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.UploadFilesRes;
-  return proto.edgeagentapis.v1.UploadFilesRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.UploadFilesRes();
+  return proto.edgeagentapis.v1.UploadFilesRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -6598,36 +7129,37 @@ proto.edgeagentapis.v1.UploadFilesRes.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.UploadFilesRes}
  */
-proto.edgeagentapis.v1.UploadFilesRes.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.UploadFilesRes.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setResult(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {boolean} */ (reader.readBool());
+        msg.setResult(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.UploadFilesRes.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.UploadFilesRes.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.UploadFilesRes.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -6636,91 +7168,97 @@ proto.edgeagentapis.v1.UploadFilesRes.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.UploadFilesRes.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.UploadFilesRes.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getResult();
   if (f) {
-    writer.writeBool(
-      1,
-      f
-    );
+    writer.writeBool(1, f);
   }
 };
-
 
 /**
  * optional bool result = 1;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.UploadFilesRes.prototype.getResult = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 1, false));
+proto.edgeagentapis.v1.UploadFilesRes.prototype.getResult = function () {
+  return /** @type {boolean} */ (
+    jspb.Message.getBooleanFieldWithDefault(this, 1, false)
+  );
 };
-
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.UploadFilesRes} returns this
  */
-proto.edgeagentapis.v1.UploadFilesRes.prototype.setResult = function(value) {
+proto.edgeagentapis.v1.UploadFilesRes.prototype.setResult = function (value) {
   return jspb.Message.setProto3BooleanField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.InfluxData.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.InfluxData.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.InfluxData} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.InfluxData.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    tagsMap: (f = msg.getTagsMap()) ? f.toObject(includeInstance, undefined) : [],
-    fieldsMap: (f = msg.getFieldsMap()) ? f.toObject(includeInstance, proto.edgeagentapis.v1.Value.toObject) : []
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.InfluxData.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.InfluxData.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.InfluxData} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.InfluxData.toObject = function (includeInstance, msg) {
+    var f,
+      obj = {
+        tagsMap: (f = msg.getTagsMap())
+          ? f.toObject(includeInstance, undefined)
+          : [],
+        fieldsMap: (f = msg.getFieldsMap())
+          ? f.toObject(includeInstance, proto.edgeagentapis.v1.Value.toObject)
+          : [],
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.InfluxData}
  */
-proto.edgeagentapis.v1.InfluxData.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.InfluxData.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.InfluxData;
-  return proto.edgeagentapis.v1.InfluxData.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.InfluxData();
+  return proto.edgeagentapis.v1.InfluxData.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -6729,44 +7267,61 @@ proto.edgeagentapis.v1.InfluxData.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.InfluxData}
  */
-proto.edgeagentapis.v1.InfluxData.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.InfluxData.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = msg.getTagsMap();
-      reader.readMessage(value, function(message, reader) {
-        jspb.Map.deserializeBinary(message, reader, jspb.BinaryReader.prototype.readString, jspb.BinaryReader.prototype.readString, null, "", "");
-         });
-      break;
-    case 2:
-      var value = msg.getFieldsMap();
-      reader.readMessage(value, function(message, reader) {
-        jspb.Map.deserializeBinary(message, reader, jspb.BinaryReader.prototype.readString, jspb.BinaryReader.prototype.readMessage, proto.edgeagentapis.v1.Value.deserializeBinaryFromReader, "", new proto.edgeagentapis.v1.Value());
-         });
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = msg.getTagsMap();
+        reader.readMessage(value, function (message, reader) {
+          jspb.Map.deserializeBinary(
+            message,
+            reader,
+            jspb.BinaryReader.prototype.readString,
+            jspb.BinaryReader.prototype.readString,
+            null,
+            "",
+            ""
+          );
+        });
+        break;
+      case 2:
+        var value = msg.getFieldsMap();
+        reader.readMessage(value, function (message, reader) {
+          jspb.Map.deserializeBinary(
+            message,
+            reader,
+            jspb.BinaryReader.prototype.readString,
+            jspb.BinaryReader.prototype.readMessage,
+            proto.edgeagentapis.v1.Value.deserializeBinaryFromReader,
+            "",
+            new proto.edgeagentapis.v1.Value()
+          );
+        });
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.InfluxData.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.InfluxData.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.InfluxData.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -6775,18 +7330,31 @@ proto.edgeagentapis.v1.InfluxData.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.InfluxData.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.InfluxData.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getTagsMap(true);
   if (f && f.getLength() > 0) {
-    f.serializeBinary(1, writer, jspb.BinaryWriter.prototype.writeString, jspb.BinaryWriter.prototype.writeString);
+    f.serializeBinary(
+      1,
+      writer,
+      jspb.BinaryWriter.prototype.writeString,
+      jspb.BinaryWriter.prototype.writeString
+    );
   }
   f = message.getFieldsMap(true);
   if (f && f.getLength() > 0) {
-    f.serializeBinary(2, writer, jspb.BinaryWriter.prototype.writeString, jspb.BinaryWriter.prototype.writeMessage, proto.edgeagentapis.v1.Value.serializeBinaryToWriter);
+    f.serializeBinary(
+      2,
+      writer,
+      jspb.BinaryWriter.prototype.writeString,
+      jspb.BinaryWriter.prototype.writeMessage,
+      proto.edgeagentapis.v1.Value.serializeBinaryToWriter
+    );
   }
 };
-
 
 /**
  * map<string, string> tags = 1;
@@ -6794,21 +7362,22 @@ proto.edgeagentapis.v1.InfluxData.serializeBinaryToWriter = function(message, wr
  * empty, instead returning `undefined`
  * @return {!jspb.Map<string,string>}
  */
-proto.edgeagentapis.v1.InfluxData.prototype.getTagsMap = function(opt_noLazyCreate) {
+proto.edgeagentapis.v1.InfluxData.prototype.getTagsMap = function (
+  opt_noLazyCreate
+) {
   return /** @type {!jspb.Map<string,string>} */ (
-      jspb.Message.getMapField(this, 1, opt_noLazyCreate,
-      null));
+    jspb.Message.getMapField(this, 1, opt_noLazyCreate, null)
+  );
 };
-
 
 /**
  * Clears values from the map. The map will be non-null.
  * @return {!proto.edgeagentapis.v1.InfluxData} returns this
  */
-proto.edgeagentapis.v1.InfluxData.prototype.clearTagsMap = function() {
+proto.edgeagentapis.v1.InfluxData.prototype.clearTagsMap = function () {
   this.getTagsMap().clear();
-  return this;};
-
+  return this;
+};
 
 /**
  * map<string, Value> fields = 2;
@@ -6816,22 +7385,27 @@ proto.edgeagentapis.v1.InfluxData.prototype.clearTagsMap = function() {
  * empty, instead returning `undefined`
  * @return {!jspb.Map<string,!proto.edgeagentapis.v1.Value>}
  */
-proto.edgeagentapis.v1.InfluxData.prototype.getFieldsMap = function(opt_noLazyCreate) {
+proto.edgeagentapis.v1.InfluxData.prototype.getFieldsMap = function (
+  opt_noLazyCreate
+) {
   return /** @type {!jspb.Map<string,!proto.edgeagentapis.v1.Value>} */ (
-      jspb.Message.getMapField(this, 2, opt_noLazyCreate,
-      proto.edgeagentapis.v1.Value));
+    jspb.Message.getMapField(
+      this,
+      2,
+      opt_noLazyCreate,
+      proto.edgeagentapis.v1.Value
+    )
+  );
 };
-
 
 /**
  * Clears values from the map. The map will be non-null.
  * @return {!proto.edgeagentapis.v1.InfluxData} returns this
  */
-proto.edgeagentapis.v1.InfluxData.prototype.clearFieldsMap = function() {
+proto.edgeagentapis.v1.InfluxData.prototype.clearFieldsMap = function () {
   this.getFieldsMap().clear();
-  return this;};
-
-
+  return this;
+};
 
 /**
  * Oneof group definitions for this message. Each group defines the field
@@ -6841,7 +7415,7 @@ proto.edgeagentapis.v1.InfluxData.prototype.clearFieldsMap = function() {
  * @private {!Array<!Array<number>>}
  * @const
  */
-proto.edgeagentapis.v1.Value.oneofGroups_ = [[1,2,3,4]];
+proto.edgeagentapis.v1.Value.oneofGroups_ = [[1, 2, 3, 4]];
 
 /**
  * @enum {number}
@@ -6851,72 +7425,75 @@ proto.edgeagentapis.v1.Value.ValueCase = {
   INT_VALUE: 1,
   DOUBLE_VALUE: 2,
   STRING_VALUE: 3,
-  BOOL_VALUE: 4
+  BOOL_VALUE: 4,
 };
 
 /**
  * @return {proto.edgeagentapis.v1.Value.ValueCase}
  */
-proto.edgeagentapis.v1.Value.prototype.getValueCase = function() {
-  return /** @type {proto.edgeagentapis.v1.Value.ValueCase} */(jspb.Message.computeOneofCase(this, proto.edgeagentapis.v1.Value.oneofGroups_[0]));
+proto.edgeagentapis.v1.Value.prototype.getValueCase = function () {
+  return /** @type {proto.edgeagentapis.v1.Value.ValueCase} */ (
+    jspb.Message.computeOneofCase(
+      this,
+      proto.edgeagentapis.v1.Value.oneofGroups_[0]
+    )
+  );
 };
-
-
 
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.Value.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.Value.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.Value} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.Value.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    intValue: jspb.Message.getFieldWithDefault(msg, 1, 0),
-    doubleValue: jspb.Message.getFloatingPointFieldWithDefault(msg, 2, 0.0),
-    stringValue: jspb.Message.getFieldWithDefault(msg, 3, ""),
-    boolValue: jspb.Message.getBooleanFieldWithDefault(msg, 4, false)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.Value.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.Value.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.Value} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.Value.toObject = function (includeInstance, msg) {
+    var f,
+      obj = {
+        intValue: jspb.Message.getFieldWithDefault(msg, 1, 0),
+        doubleValue: jspb.Message.getFloatingPointFieldWithDefault(msg, 2, 0.0),
+        stringValue: jspb.Message.getFieldWithDefault(msg, 3, ""),
+        boolValue: jspb.Message.getBooleanFieldWithDefault(msg, 4, false),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.Value}
  */
-proto.edgeagentapis.v1.Value.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.Value.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.Value;
+  var msg = new proto.edgeagentapis.v1.Value();
   return proto.edgeagentapis.v1.Value.deserializeBinaryFromReader(msg, reader);
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -6925,48 +7502,49 @@ proto.edgeagentapis.v1.Value.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.Value}
  */
-proto.edgeagentapis.v1.Value.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.Value.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {number} */ (reader.readInt64());
-      msg.setIntValue(value);
-      break;
-    case 2:
-      var value = /** @type {number} */ (reader.readDouble());
-      msg.setDoubleValue(value);
-      break;
-    case 3:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setStringValue(value);
-      break;
-    case 4:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setBoolValue(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {number} */ (reader.readInt64());
+        msg.setIntValue(value);
+        break;
+      case 2:
+        var value = /** @type {number} */ (reader.readDouble());
+        msg.setDoubleValue(value);
+        break;
+      case 3:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setStringValue(value);
+        break;
+      case 4:
+        var value = /** @type {boolean} */ (reader.readBool());
+        msg.setBoolValue(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.Value.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.Value.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.Value.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -6975,237 +7553,258 @@ proto.edgeagentapis.v1.Value.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.Value.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.Value.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = /** @type {number} */ (jspb.Message.getField(message, 1));
   if (f != null) {
-    writer.writeInt64(
-      1,
-      f
-    );
+    writer.writeInt64(1, f);
   }
   f = /** @type {number} */ (jspb.Message.getField(message, 2));
   if (f != null) {
-    writer.writeDouble(
-      2,
-      f
-    );
+    writer.writeDouble(2, f);
   }
   f = /** @type {string} */ (jspb.Message.getField(message, 3));
   if (f != null) {
-    writer.writeString(
-      3,
-      f
-    );
+    writer.writeString(3, f);
   }
   f = /** @type {boolean} */ (jspb.Message.getField(message, 4));
   if (f != null) {
-    writer.writeBool(
-      4,
-      f
-    );
+    writer.writeBool(4, f);
   }
 };
-
 
 /**
  * optional int64 int_value = 1;
  * @return {number}
  */
-proto.edgeagentapis.v1.Value.prototype.getIntValue = function() {
+proto.edgeagentapis.v1.Value.prototype.getIntValue = function () {
   return /** @type {number} */ (jspb.Message.getFieldWithDefault(this, 1, 0));
 };
-
 
 /**
  * @param {number} value
  * @return {!proto.edgeagentapis.v1.Value} returns this
  */
-proto.edgeagentapis.v1.Value.prototype.setIntValue = function(value) {
-  return jspb.Message.setOneofField(this, 1, proto.edgeagentapis.v1.Value.oneofGroups_[0], value);
+proto.edgeagentapis.v1.Value.prototype.setIntValue = function (value) {
+  return jspb.Message.setOneofField(
+    this,
+    1,
+    proto.edgeagentapis.v1.Value.oneofGroups_[0],
+    value
+  );
 };
-
 
 /**
  * Clears the field making it undefined.
  * @return {!proto.edgeagentapis.v1.Value} returns this
  */
-proto.edgeagentapis.v1.Value.prototype.clearIntValue = function() {
-  return jspb.Message.setOneofField(this, 1, proto.edgeagentapis.v1.Value.oneofGroups_[0], undefined);
+proto.edgeagentapis.v1.Value.prototype.clearIntValue = function () {
+  return jspb.Message.setOneofField(
+    this,
+    1,
+    proto.edgeagentapis.v1.Value.oneofGroups_[0],
+    undefined
+  );
 };
-
 
 /**
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.edgeagentapis.v1.Value.prototype.hasIntValue = function() {
+proto.edgeagentapis.v1.Value.prototype.hasIntValue = function () {
   return jspb.Message.getField(this, 1) != null;
 };
-
 
 /**
  * optional double double_value = 2;
  * @return {number}
  */
-proto.edgeagentapis.v1.Value.prototype.getDoubleValue = function() {
-  return /** @type {number} */ (jspb.Message.getFloatingPointFieldWithDefault(this, 2, 0.0));
+proto.edgeagentapis.v1.Value.prototype.getDoubleValue = function () {
+  return /** @type {number} */ (
+    jspb.Message.getFloatingPointFieldWithDefault(this, 2, 0.0)
+  );
 };
-
 
 /**
  * @param {number} value
  * @return {!proto.edgeagentapis.v1.Value} returns this
  */
-proto.edgeagentapis.v1.Value.prototype.setDoubleValue = function(value) {
-  return jspb.Message.setOneofField(this, 2, proto.edgeagentapis.v1.Value.oneofGroups_[0], value);
+proto.edgeagentapis.v1.Value.prototype.setDoubleValue = function (value) {
+  return jspb.Message.setOneofField(
+    this,
+    2,
+    proto.edgeagentapis.v1.Value.oneofGroups_[0],
+    value
+  );
 };
-
 
 /**
  * Clears the field making it undefined.
  * @return {!proto.edgeagentapis.v1.Value} returns this
  */
-proto.edgeagentapis.v1.Value.prototype.clearDoubleValue = function() {
-  return jspb.Message.setOneofField(this, 2, proto.edgeagentapis.v1.Value.oneofGroups_[0], undefined);
+proto.edgeagentapis.v1.Value.prototype.clearDoubleValue = function () {
+  return jspb.Message.setOneofField(
+    this,
+    2,
+    proto.edgeagentapis.v1.Value.oneofGroups_[0],
+    undefined
+  );
 };
-
 
 /**
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.edgeagentapis.v1.Value.prototype.hasDoubleValue = function() {
+proto.edgeagentapis.v1.Value.prototype.hasDoubleValue = function () {
   return jspb.Message.getField(this, 2) != null;
 };
-
 
 /**
  * optional string string_value = 3;
  * @return {string}
  */
-proto.edgeagentapis.v1.Value.prototype.getStringValue = function() {
+proto.edgeagentapis.v1.Value.prototype.getStringValue = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.Value} returns this
  */
-proto.edgeagentapis.v1.Value.prototype.setStringValue = function(value) {
-  return jspb.Message.setOneofField(this, 3, proto.edgeagentapis.v1.Value.oneofGroups_[0], value);
+proto.edgeagentapis.v1.Value.prototype.setStringValue = function (value) {
+  return jspb.Message.setOneofField(
+    this,
+    3,
+    proto.edgeagentapis.v1.Value.oneofGroups_[0],
+    value
+  );
 };
-
 
 /**
  * Clears the field making it undefined.
  * @return {!proto.edgeagentapis.v1.Value} returns this
  */
-proto.edgeagentapis.v1.Value.prototype.clearStringValue = function() {
-  return jspb.Message.setOneofField(this, 3, proto.edgeagentapis.v1.Value.oneofGroups_[0], undefined);
+proto.edgeagentapis.v1.Value.prototype.clearStringValue = function () {
+  return jspb.Message.setOneofField(
+    this,
+    3,
+    proto.edgeagentapis.v1.Value.oneofGroups_[0],
+    undefined
+  );
 };
-
 
 /**
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.edgeagentapis.v1.Value.prototype.hasStringValue = function() {
+proto.edgeagentapis.v1.Value.prototype.hasStringValue = function () {
   return jspb.Message.getField(this, 3) != null;
 };
-
 
 /**
  * optional bool bool_value = 4;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.Value.prototype.getBoolValue = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 4, false));
+proto.edgeagentapis.v1.Value.prototype.getBoolValue = function () {
+  return /** @type {boolean} */ (
+    jspb.Message.getBooleanFieldWithDefault(this, 4, false)
+  );
 };
-
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.Value} returns this
  */
-proto.edgeagentapis.v1.Value.prototype.setBoolValue = function(value) {
-  return jspb.Message.setOneofField(this, 4, proto.edgeagentapis.v1.Value.oneofGroups_[0], value);
+proto.edgeagentapis.v1.Value.prototype.setBoolValue = function (value) {
+  return jspb.Message.setOneofField(
+    this,
+    4,
+    proto.edgeagentapis.v1.Value.oneofGroups_[0],
+    value
+  );
 };
-
 
 /**
  * Clears the field making it undefined.
  * @return {!proto.edgeagentapis.v1.Value} returns this
  */
-proto.edgeagentapis.v1.Value.prototype.clearBoolValue = function() {
-  return jspb.Message.setOneofField(this, 4, proto.edgeagentapis.v1.Value.oneofGroups_[0], undefined);
+proto.edgeagentapis.v1.Value.prototype.clearBoolValue = function () {
+  return jspb.Message.setOneofField(
+    this,
+    4,
+    proto.edgeagentapis.v1.Value.oneofGroups_[0],
+    undefined
+  );
 };
-
 
 /**
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.edgeagentapis.v1.Value.prototype.hasBoolValue = function() {
+proto.edgeagentapis.v1.Value.prototype.hasBoolValue = function () {
   return jspb.Message.getField(this, 4) != null;
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.toObject(opt_includeInstance, this);
-};
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.toObject =
+    function (includeInstance, msg) {
+      var f,
+        obj = {};
 
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-
-  };
-
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
+      if (includeInstance) {
+        obj.$jspbMessageInstance = msg;
+      }
+      return obj;
+    };
 }
-
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.deserializeBinary = function(bytes) {
-  var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq;
-  return proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.deserializeBinaryFromReader(msg, reader);
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.deserializeBinary =
+  function (bytes) {
+    var reader = new jspb.BinaryReader(bytes);
+    var msg =
+      new proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq();
+    return proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.deserializeBinaryFromReader(
+      msg,
+      reader
+    );
+  };
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -7214,32 +7813,35 @@ proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.deserializeBi
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -7248,67 +7850,76 @@ proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.prototype.ser
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    did: jspb.Message.getFieldWithDefault(msg, 1, ""),
-    ecdsa512PubKey: (f = msg.getEcdsa512PubKey()) && proto.edgeagentapis.v1.ECDSAPubKey512.toObject(includeInstance, f),
-    aes128Key: (f = msg.getAes128Key()) && proto.edgeagentapis.v1.AES128Key.toObject(includeInstance, f)
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoReq.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.toObject =
+    function (opt_includeInstance) {
+      return proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.toObject(
+        opt_includeInstance,
+        this
+      );
+    };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.toObject =
+    function (includeInstance, msg) {
+      var f,
+        obj = {
+          did: jspb.Message.getFieldWithDefault(msg, 1, ""),
+          ecdsa512PubKey:
+            (f = msg.getEcdsa512PubKey()) &&
+            proto.edgeagentapis.v1.ECDSAPubKey512.toObject(includeInstance, f),
+          aes128Key:
+            (f = msg.getAes128Key()) &&
+            proto.edgeagentapis.v1.AES128Key.toObject(includeInstance, f),
+        };
+
+      if (includeInstance) {
+        obj.$jspbMessageInstance = msg;
+      }
+      return obj;
+    };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.deserializeBinary = function(bytes) {
-  var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes;
-  return proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.deserializeBinaryFromReader(msg, reader);
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.deserializeBinary =
+  function (bytes) {
+    var reader = new jspb.BinaryReader(bytes);
+    var msg =
+      new proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes();
+    return proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.deserializeBinaryFromReader(
+      msg,
+      reader
+    );
+  };
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -7317,46 +7928,55 @@ proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.deserializeBi
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.deserializeBinaryFromReader = function(msg, reader) {
-  while (reader.nextField()) {
-    if (reader.isEndGroup()) {
-      break;
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.deserializeBinaryFromReader =
+  function (msg, reader) {
+    while (reader.nextField()) {
+      if (reader.isEndGroup()) {
+        break;
+      }
+      var field = reader.getFieldNumber();
+      switch (field) {
+        case 1:
+          var value = /** @type {string} */ (reader.readString());
+          msg.setDid(value);
+          break;
+        case 2:
+          var value = new proto.edgeagentapis.v1.ECDSAPubKey512();
+          reader.readMessage(
+            value,
+            proto.edgeagentapis.v1.ECDSAPubKey512.deserializeBinaryFromReader
+          );
+          msg.setEcdsa512PubKey(value);
+          break;
+        case 3:
+          var value = new proto.edgeagentapis.v1.AES128Key();
+          reader.readMessage(
+            value,
+            proto.edgeagentapis.v1.AES128Key.deserializeBinaryFromReader
+          );
+          msg.setAes128Key(value);
+          break;
+        default:
+          reader.skipField();
+          break;
+      }
     }
-    var field = reader.getFieldNumber();
-    switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setDid(value);
-      break;
-    case 2:
-      var value = new proto.edgeagentapis.v1.ECDSAPubKey512;
-      reader.readMessage(value,proto.edgeagentapis.v1.ECDSAPubKey512.deserializeBinaryFromReader);
-      msg.setEcdsa512PubKey(value);
-      break;
-    case 3:
-      var value = new proto.edgeagentapis.v1.AES128Key;
-      reader.readMessage(value,proto.edgeagentapis.v1.AES128Key.deserializeBinaryFromReader);
-      msg.setAes128Key(value);
-      break;
-    default:
-      reader.skipField();
-      break;
-    }
-  }
-  return msg;
-};
-
+    return msg;
+  };
 
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.serializeBinary = function() {
-  var writer = new jspb.BinaryWriter();
-  proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.serializeBinaryToWriter(this, writer);
-  return writer.getResultBuffer();
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.serializeBinary =
+  function () {
+    var writer = new jspb.BinaryWriter();
+    proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.serializeBinaryToWriter(
+      this,
+      writer
+    );
+    return writer.getResultBuffer();
+  };
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -7365,181 +7985,192 @@ proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.ser
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.serializeBinaryToWriter = function(message, writer) {
-  var f = undefined;
-  f = message.getDid();
-  if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
-  }
-  f = message.getEcdsa512PubKey();
-  if (f != null) {
-    writer.writeMessage(
-      2,
-      f,
-      proto.edgeagentapis.v1.ECDSAPubKey512.serializeBinaryToWriter
-    );
-  }
-  f = message.getAes128Key();
-  if (f != null) {
-    writer.writeMessage(
-      3,
-      f,
-      proto.edgeagentapis.v1.AES128Key.serializeBinaryToWriter
-    );
-  }
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.serializeBinaryToWriter =
+  function (message, writer) {
+    var f = undefined;
+    f = message.getDid();
+    if (f.length > 0) {
+      writer.writeString(1, f);
+    }
+    f = message.getEcdsa512PubKey();
+    if (f != null) {
+      writer.writeMessage(
+        2,
+        f,
+        proto.edgeagentapis.v1.ECDSAPubKey512.serializeBinaryToWriter
+      );
+    }
+    f = message.getAes128Key();
+    if (f != null) {
+      writer.writeMessage(
+        3,
+        f,
+        proto.edgeagentapis.v1.AES128Key.serializeBinaryToWriter
+      );
+    }
+  };
 
 /**
  * optional string did = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.getDid = function() {
-  return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.getDid =
+  function () {
+    return /** @type {string} */ (
+      jspb.Message.getFieldWithDefault(this, 1, "")
+    );
+  };
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes} returns this
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.setDid = function(value) {
-  return jspb.Message.setProto3StringField(this, 1, value);
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.setDid =
+  function (value) {
+    return jspb.Message.setProto3StringField(this, 1, value);
+  };
 
 /**
  * optional ECDSAPubKey512 ECDSA512_pub_key = 2;
  * @return {?proto.edgeagentapis.v1.ECDSAPubKey512}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.getEcdsa512PubKey = function() {
-  return /** @type{?proto.edgeagentapis.v1.ECDSAPubKey512} */ (
-    jspb.Message.getWrapperField(this, proto.edgeagentapis.v1.ECDSAPubKey512, 2));
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.getEcdsa512PubKey =
+  function () {
+    return /** @type{?proto.edgeagentapis.v1.ECDSAPubKey512} */ (
+      jspb.Message.getWrapperField(
+        this,
+        proto.edgeagentapis.v1.ECDSAPubKey512,
+        2
+      )
+    );
+  };
 
 /**
  * @param {?proto.edgeagentapis.v1.ECDSAPubKey512|undefined} value
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes} returns this
-*/
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.setEcdsa512PubKey = function(value) {
-  return jspb.Message.setWrapperField(this, 2, value);
-};
-
+ */
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.setEcdsa512PubKey =
+  function (value) {
+    return jspb.Message.setWrapperField(this, 2, value);
+  };
 
 /**
  * Clears the message field making it undefined.
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes} returns this
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.clearEcdsa512PubKey = function() {
-  return this.setEcdsa512PubKey(undefined);
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.clearEcdsa512PubKey =
+  function () {
+    return this.setEcdsa512PubKey(undefined);
+  };
 
 /**
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.hasEcdsa512PubKey = function() {
-  return jspb.Message.getField(this, 2) != null;
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.hasEcdsa512PubKey =
+  function () {
+    return jspb.Message.getField(this, 2) != null;
+  };
 
 /**
  * optional AES128Key AES128_key = 3;
  * @return {?proto.edgeagentapis.v1.AES128Key}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.getAes128Key = function() {
-  return /** @type{?proto.edgeagentapis.v1.AES128Key} */ (
-    jspb.Message.getWrapperField(this, proto.edgeagentapis.v1.AES128Key, 3));
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.getAes128Key =
+  function () {
+    return /** @type{?proto.edgeagentapis.v1.AES128Key} */ (
+      jspb.Message.getWrapperField(this, proto.edgeagentapis.v1.AES128Key, 3)
+    );
+  };
 
 /**
  * @param {?proto.edgeagentapis.v1.AES128Key|undefined} value
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes} returns this
-*/
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.setAes128Key = function(value) {
-  return jspb.Message.setWrapperField(this, 3, value);
-};
-
+ */
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.setAes128Key =
+  function (value) {
+    return jspb.Message.setWrapperField(this, 3, value);
+  };
 
 /**
  * Clears the message field making it undefined.
  * @return {!proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes} returns this
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.clearAes128Key = function() {
-  return this.setAes128Key(undefined);
-};
-
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.clearAes128Key =
+  function () {
+    return this.setAes128Key(undefined);
+  };
 
 /**
  * Returns whether this field is set.
  * @return {boolean}
  */
-proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.hasAes128Key = function() {
-  return jspb.Message.getField(this, 3) != null;
-};
-
-
-
-
-
-if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.ECDSAPubKey512.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.ECDSAPubKey512.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.ECDSAPubKey512} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.ECDSAPubKey512.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    pubx: msg.getPubx_asB64(),
-    puby: msg.getPuby_asB64()
+proto.edgeagentapis.v1.CreateDeviceIdentityWithAdditionalCryptoRes.prototype.hasAes128Key =
+  function () {
+    return jspb.Message.getField(this, 3) != null;
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+if (jspb.Message.GENERATE_TO_OBJECT) {
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.ECDSAPubKey512.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.ECDSAPubKey512.toObject(
+      opt_includeInstance,
+      this
+    );
+  };
 
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.ECDSAPubKey512} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.ECDSAPubKey512.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        pubx: msg.getPubx_asB64(),
+        puby: msg.getPuby_asB64(),
+      };
+
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.ECDSAPubKey512}
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.ECDSAPubKey512.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.ECDSAPubKey512;
-  return proto.edgeagentapis.v1.ECDSAPubKey512.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.ECDSAPubKey512();
+  return proto.edgeagentapis.v1.ECDSAPubKey512.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -7548,40 +8179,41 @@ proto.edgeagentapis.v1.ECDSAPubKey512.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.ECDSAPubKey512}
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.ECDSAPubKey512.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 2:
-      var value = /** @type {!Uint8Array} */ (reader.readBytes());
-      msg.setPubx(value);
-      break;
-    case 3:
-      var value = /** @type {!Uint8Array} */ (reader.readBytes());
-      msg.setPuby(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 2:
+        var value = /** @type {!Uint8Array} */ (reader.readBytes());
+        msg.setPubx(value);
+        break;
+      case 3:
+        var value = /** @type {!Uint8Array} */ (reader.readBytes());
+        msg.setPuby(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.ECDSAPubKey512.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.ECDSAPubKey512.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -7590,44 +8222,39 @@ proto.edgeagentapis.v1.ECDSAPubKey512.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.ECDSAPubKey512.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getPubx_asU8();
   if (f.length > 0) {
-    writer.writeBytes(
-      2,
-      f
-    );
+    writer.writeBytes(2, f);
   }
   f = message.getPuby_asU8();
   if (f.length > 0) {
-    writer.writeBytes(
-      3,
-      f
-    );
+    writer.writeBytes(3, f);
   }
 };
-
 
 /**
  * optional bytes pubX = 2;
  * @return {!(string|Uint8Array)}
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPubx = function() {
-  return /** @type {!(string|Uint8Array)} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
+proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPubx = function () {
+  return /** @type {!(string|Uint8Array)} */ (
+    jspb.Message.getFieldWithDefault(this, 2, "")
+  );
 };
-
 
 /**
  * optional bytes pubX = 2;
  * This is a type-conversion wrapper around `getPubx()`
  * @return {string}
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPubx_asB64 = function() {
-  return /** @type {string} */ (jspb.Message.bytesAsB64(
-      this.getPubx()));
+proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPubx_asB64 = function () {
+  return /** @type {string} */ (jspb.Message.bytesAsB64(this.getPubx()));
 };
-
 
 /**
  * optional bytes pubX = 2;
@@ -7636,40 +8263,36 @@ proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPubx_asB64 = function() {
  * This is a type-conversion wrapper around `getPubx()`
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPubx_asU8 = function() {
-  return /** @type {!Uint8Array} */ (jspb.Message.bytesAsU8(
-      this.getPubx()));
+proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPubx_asU8 = function () {
+  return /** @type {!Uint8Array} */ (jspb.Message.bytesAsU8(this.getPubx()));
 };
-
 
 /**
  * @param {!(string|Uint8Array)} value
  * @return {!proto.edgeagentapis.v1.ECDSAPubKey512} returns this
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.prototype.setPubx = function(value) {
+proto.edgeagentapis.v1.ECDSAPubKey512.prototype.setPubx = function (value) {
   return jspb.Message.setProto3BytesField(this, 2, value);
 };
 
-
 /**
  * optional bytes pubY = 3;
  * @return {!(string|Uint8Array)}
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPuby = function() {
-  return /** @type {!(string|Uint8Array)} */ (jspb.Message.getFieldWithDefault(this, 3, ""));
+proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPuby = function () {
+  return /** @type {!(string|Uint8Array)} */ (
+    jspb.Message.getFieldWithDefault(this, 3, "")
+  );
 };
-
 
 /**
  * optional bytes pubY = 3;
  * This is a type-conversion wrapper around `getPuby()`
  * @return {string}
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPuby_asB64 = function() {
-  return /** @type {string} */ (jspb.Message.bytesAsB64(
-      this.getPuby()));
+proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPuby_asB64 = function () {
+  return /** @type {string} */ (jspb.Message.bytesAsB64(this.getPuby()));
 };
-
 
 /**
  * optional bytes pubY = 3;
@@ -7678,76 +8301,73 @@ proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPuby_asB64 = function() {
  * This is a type-conversion wrapper around `getPuby()`
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPuby_asU8 = function() {
-  return /** @type {!Uint8Array} */ (jspb.Message.bytesAsU8(
-      this.getPuby()));
+proto.edgeagentapis.v1.ECDSAPubKey512.prototype.getPuby_asU8 = function () {
+  return /** @type {!Uint8Array} */ (jspb.Message.bytesAsU8(this.getPuby()));
 };
-
 
 /**
  * @param {!(string|Uint8Array)} value
  * @return {!proto.edgeagentapis.v1.ECDSAPubKey512} returns this
  */
-proto.edgeagentapis.v1.ECDSAPubKey512.prototype.setPuby = function(value) {
+proto.edgeagentapis.v1.ECDSAPubKey512.prototype.setPuby = function (value) {
   return jspb.Message.setProto3BytesField(this, 3, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.AES128Key.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.AES128Key.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.AES128Key} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.AES128Key.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    keybits: msg.getKeybits_asB64(),
-    keybitsstring: jspb.Message.getFieldWithDefault(msg, 2, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.AES128Key.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.AES128Key.toObject(opt_includeInstance, this);
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.AES128Key} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.AES128Key.toObject = function (includeInstance, msg) {
+    var f,
+      obj = {
+        keybits: msg.getKeybits_asB64(),
+        keybitsstring: jspb.Message.getFieldWithDefault(msg, 2, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.AES128Key}
  */
-proto.edgeagentapis.v1.AES128Key.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.AES128Key.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.AES128Key;
-  return proto.edgeagentapis.v1.AES128Key.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.AES128Key();
+  return proto.edgeagentapis.v1.AES128Key.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -7756,40 +8376,41 @@ proto.edgeagentapis.v1.AES128Key.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.AES128Key}
  */
-proto.edgeagentapis.v1.AES128Key.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.AES128Key.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {!Uint8Array} */ (reader.readBytes());
-      msg.setKeybits(value);
-      break;
-    case 2:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setKeybitsstring(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {!Uint8Array} */ (reader.readBytes());
+        msg.setKeybits(value);
+        break;
+      case 2:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setKeybitsstring(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.AES128Key.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.AES128Key.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.AES128Key.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -7798,44 +8419,39 @@ proto.edgeagentapis.v1.AES128Key.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.AES128Key.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.AES128Key.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getKeybits_asU8();
   if (f.length > 0) {
-    writer.writeBytes(
-      1,
-      f
-    );
+    writer.writeBytes(1, f);
   }
   f = message.getKeybitsstring();
   if (f.length > 0) {
-    writer.writeString(
-      2,
-      f
-    );
+    writer.writeString(2, f);
   }
 };
-
 
 /**
  * optional bytes keyBits = 1;
  * @return {!(string|Uint8Array)}
  */
-proto.edgeagentapis.v1.AES128Key.prototype.getKeybits = function() {
-  return /** @type {!(string|Uint8Array)} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
+proto.edgeagentapis.v1.AES128Key.prototype.getKeybits = function () {
+  return /** @type {!(string|Uint8Array)} */ (
+    jspb.Message.getFieldWithDefault(this, 1, "")
+  );
 };
-
 
 /**
  * optional bytes keyBits = 1;
  * This is a type-conversion wrapper around `getKeybits()`
  * @return {string}
  */
-proto.edgeagentapis.v1.AES128Key.prototype.getKeybits_asB64 = function() {
-  return /** @type {string} */ (jspb.Message.bytesAsB64(
-      this.getKeybits()));
+proto.edgeagentapis.v1.AES128Key.prototype.getKeybits_asB64 = function () {
+  return /** @type {string} */ (jspb.Message.bytesAsB64(this.getKeybits()));
 };
-
 
 /**
  * optional bytes keyBits = 1;
@@ -7844,93 +8460,94 @@ proto.edgeagentapis.v1.AES128Key.prototype.getKeybits_asB64 = function() {
  * This is a type-conversion wrapper around `getKeybits()`
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.AES128Key.prototype.getKeybits_asU8 = function() {
-  return /** @type {!Uint8Array} */ (jspb.Message.bytesAsU8(
-      this.getKeybits()));
+proto.edgeagentapis.v1.AES128Key.prototype.getKeybits_asU8 = function () {
+  return /** @type {!Uint8Array} */ (jspb.Message.bytesAsU8(this.getKeybits()));
 };
-
 
 /**
  * @param {!(string|Uint8Array)} value
  * @return {!proto.edgeagentapis.v1.AES128Key} returns this
  */
-proto.edgeagentapis.v1.AES128Key.prototype.setKeybits = function(value) {
+proto.edgeagentapis.v1.AES128Key.prototype.setKeybits = function (value) {
   return jspb.Message.setProto3BytesField(this, 1, value);
 };
-
 
 /**
  * optional string keyBitsString = 2;
  * @return {string}
  */
-proto.edgeagentapis.v1.AES128Key.prototype.getKeybitsstring = function() {
+proto.edgeagentapis.v1.AES128Key.prototype.getKeybitsstring = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 2, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.AES128Key} returns this
  */
-proto.edgeagentapis.v1.AES128Key.prototype.setKeybitsstring = function(value) {
+proto.edgeagentapis.v1.AES128Key.prototype.setKeybitsstring = function (value) {
   return jspb.Message.setProto3StringField(this, 2, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.IsAuthorisedReq.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.IsAuthorisedReq.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.IsAuthorisedReq} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.IsAuthorisedReq.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    sessionid: jspb.Message.getFieldWithDefault(msg, 1, "")
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.IsAuthorisedReq.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.IsAuthorisedReq.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.IsAuthorisedReq} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.IsAuthorisedReq.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        sessionid: jspb.Message.getFieldWithDefault(msg, 1, ""),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.IsAuthorisedReq}
  */
-proto.edgeagentapis.v1.IsAuthorisedReq.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.IsAuthorisedReq.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.IsAuthorisedReq;
-  return proto.edgeagentapis.v1.IsAuthorisedReq.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.IsAuthorisedReq();
+  return proto.edgeagentapis.v1.IsAuthorisedReq.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -7939,36 +8556,37 @@ proto.edgeagentapis.v1.IsAuthorisedReq.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.IsAuthorisedReq}
  */
-proto.edgeagentapis.v1.IsAuthorisedReq.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.IsAuthorisedReq.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {string} */ (reader.readString());
-      msg.setSessionid(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {string} */ (reader.readString());
+        msg.setSessionid(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.IsAuthorisedReq.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.IsAuthorisedReq.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.IsAuthorisedReq.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -7977,90 +8595,95 @@ proto.edgeagentapis.v1.IsAuthorisedReq.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.IsAuthorisedReq.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.IsAuthorisedReq.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getSessionid();
   if (f.length > 0) {
-    writer.writeString(
-      1,
-      f
-    );
+    writer.writeString(1, f);
   }
 };
-
 
 /**
  * optional string sessionID = 1;
  * @return {string}
  */
-proto.edgeagentapis.v1.IsAuthorisedReq.prototype.getSessionid = function() {
+proto.edgeagentapis.v1.IsAuthorisedReq.prototype.getSessionid = function () {
   return /** @type {string} */ (jspb.Message.getFieldWithDefault(this, 1, ""));
 };
-
 
 /**
  * @param {string} value
  * @return {!proto.edgeagentapis.v1.IsAuthorisedReq} returns this
  */
-proto.edgeagentapis.v1.IsAuthorisedReq.prototype.setSessionid = function(value) {
+proto.edgeagentapis.v1.IsAuthorisedReq.prototype.setSessionid = function (
+  value
+) {
   return jspb.Message.setProto3StringField(this, 1, value);
 };
 
-
-
-
-
 if (jspb.Message.GENERATE_TO_OBJECT) {
-/**
- * Creates an object representation of this proto.
- * Field names that are reserved in JavaScript and will be renamed to pb_name.
- * Optional fields that are not set will be set to undefined.
- * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
- * For the list of reserved names please see:
- *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
- * @param {boolean=} opt_includeInstance Deprecated. whether to include the
- *     JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @return {!Object}
- */
-proto.edgeagentapis.v1.IsAuthorisedRes.prototype.toObject = function(opt_includeInstance) {
-  return proto.edgeagentapis.v1.IsAuthorisedRes.toObject(opt_includeInstance, this);
-};
-
-
-/**
- * Static version of the {@see toObject} method.
- * @param {boolean|undefined} includeInstance Deprecated. Whether to include
- *     the JSPB instance for transitional soy proto support:
- *     http://goto/soy-param-migration
- * @param {!proto.edgeagentapis.v1.IsAuthorisedRes} msg The msg instance to transform.
- * @return {!Object}
- * @suppress {unusedLocalVariables} f is only used for nested messages
- */
-proto.edgeagentapis.v1.IsAuthorisedRes.toObject = function(includeInstance, msg) {
-  var f, obj = {
-    status: jspb.Message.getBooleanFieldWithDefault(msg, 1, false)
+  /**
+   * Creates an object representation of this proto.
+   * Field names that are reserved in JavaScript and will be renamed to pb_name.
+   * Optional fields that are not set will be set to undefined.
+   * To access a reserved field use, foo.pb_<name>, eg, foo.pb_default.
+   * For the list of reserved names please see:
+   *     net/proto2/compiler/js/internal/generator.cc#kKeyword.
+   * @param {boolean=} opt_includeInstance Deprecated. whether to include the
+   *     JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @return {!Object}
+   */
+  proto.edgeagentapis.v1.IsAuthorisedRes.prototype.toObject = function (
+    opt_includeInstance
+  ) {
+    return proto.edgeagentapis.v1.IsAuthorisedRes.toObject(
+      opt_includeInstance,
+      this
+    );
   };
 
-  if (includeInstance) {
-    obj.$jspbMessageInstance = msg;
-  }
-  return obj;
-};
-}
+  /**
+   * Static version of the {@see toObject} method.
+   * @param {boolean|undefined} includeInstance Deprecated. Whether to include
+   *     the JSPB instance for transitional soy proto support:
+   *     http://goto/soy-param-migration
+   * @param {!proto.edgeagentapis.v1.IsAuthorisedRes} msg The msg instance to transform.
+   * @return {!Object}
+   * @suppress {unusedLocalVariables} f is only used for nested messages
+   */
+  proto.edgeagentapis.v1.IsAuthorisedRes.toObject = function (
+    includeInstance,
+    msg
+  ) {
+    var f,
+      obj = {
+        status: jspb.Message.getBooleanFieldWithDefault(msg, 1, false),
+      };
 
+    if (includeInstance) {
+      obj.$jspbMessageInstance = msg;
+    }
+    return obj;
+  };
+}
 
 /**
  * Deserializes binary data (in protobuf wire format).
  * @param {jspb.ByteSource} bytes The bytes to deserialize.
  * @return {!proto.edgeagentapis.v1.IsAuthorisedRes}
  */
-proto.edgeagentapis.v1.IsAuthorisedRes.deserializeBinary = function(bytes) {
+proto.edgeagentapis.v1.IsAuthorisedRes.deserializeBinary = function (bytes) {
   var reader = new jspb.BinaryReader(bytes);
-  var msg = new proto.edgeagentapis.v1.IsAuthorisedRes;
-  return proto.edgeagentapis.v1.IsAuthorisedRes.deserializeBinaryFromReader(msg, reader);
+  var msg = new proto.edgeagentapis.v1.IsAuthorisedRes();
+  return proto.edgeagentapis.v1.IsAuthorisedRes.deserializeBinaryFromReader(
+    msg,
+    reader
+  );
 };
-
 
 /**
  * Deserializes binary data (in protobuf wire format) from the
@@ -8069,36 +8692,37 @@ proto.edgeagentapis.v1.IsAuthorisedRes.deserializeBinary = function(bytes) {
  * @param {!jspb.BinaryReader} reader The BinaryReader to use.
  * @return {!proto.edgeagentapis.v1.IsAuthorisedRes}
  */
-proto.edgeagentapis.v1.IsAuthorisedRes.deserializeBinaryFromReader = function(msg, reader) {
+proto.edgeagentapis.v1.IsAuthorisedRes.deserializeBinaryFromReader = function (
+  msg,
+  reader
+) {
   while (reader.nextField()) {
     if (reader.isEndGroup()) {
       break;
     }
     var field = reader.getFieldNumber();
     switch (field) {
-    case 1:
-      var value = /** @type {boolean} */ (reader.readBool());
-      msg.setStatus(value);
-      break;
-    default:
-      reader.skipField();
-      break;
+      case 1:
+        var value = /** @type {boolean} */ (reader.readBool());
+        msg.setStatus(value);
+        break;
+      default:
+        reader.skipField();
+        break;
     }
   }
   return msg;
 };
 
-
 /**
  * Serializes the message to binary data (in protobuf wire format).
  * @return {!Uint8Array}
  */
-proto.edgeagentapis.v1.IsAuthorisedRes.prototype.serializeBinary = function() {
+proto.edgeagentapis.v1.IsAuthorisedRes.prototype.serializeBinary = function () {
   var writer = new jspb.BinaryWriter();
   proto.edgeagentapis.v1.IsAuthorisedRes.serializeBinaryToWriter(this, writer);
   return writer.getResultBuffer();
 };
-
 
 /**
  * Serializes the given message to binary data (in protobuf wire
@@ -8107,34 +8731,33 @@ proto.edgeagentapis.v1.IsAuthorisedRes.prototype.serializeBinary = function() {
  * @param {!jspb.BinaryWriter} writer
  * @suppress {unusedLocalVariables} f is only used for nested messages
  */
-proto.edgeagentapis.v1.IsAuthorisedRes.serializeBinaryToWriter = function(message, writer) {
+proto.edgeagentapis.v1.IsAuthorisedRes.serializeBinaryToWriter = function (
+  message,
+  writer
+) {
   var f = undefined;
   f = message.getStatus();
   if (f) {
-    writer.writeBool(
-      1,
-      f
-    );
+    writer.writeBool(1, f);
   }
 };
-
 
 /**
  * optional bool status = 1;
  * @return {boolean}
  */
-proto.edgeagentapis.v1.IsAuthorisedRes.prototype.getStatus = function() {
-  return /** @type {boolean} */ (jspb.Message.getBooleanFieldWithDefault(this, 1, false));
+proto.edgeagentapis.v1.IsAuthorisedRes.prototype.getStatus = function () {
+  return /** @type {boolean} */ (
+    jspb.Message.getBooleanFieldWithDefault(this, 1, false)
+  );
 };
-
 
 /**
  * @param {boolean} value
  * @return {!proto.edgeagentapis.v1.IsAuthorisedRes} returns this
  */
-proto.edgeagentapis.v1.IsAuthorisedRes.prototype.setStatus = function(value) {
+proto.edgeagentapis.v1.IsAuthorisedRes.prototype.setStatus = function (value) {
   return jspb.Message.setProto3BooleanField(this, 1, value);
 };
-
 
 goog.object.extend(exports, proto.edgeagentapis.v1);

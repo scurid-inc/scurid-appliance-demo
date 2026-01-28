@@ -1,129 +1,102 @@
-import * as logger from './utils/logger';
+// This is the renderer process that runs when authentication is successful (Think of it as the "success" page)
+
+import * as logger from "./utils/logger";
 
 class SuccessRenderer {
   private userEmail: string;
 
-  constructor() {
-    logger.info('SuccessRenderer: constructor');
-    this.userEmail = sessionStorage.getItem('userEmail') || 'User';
+  constructor(userEmail: string) {
+    this.userEmail = userEmail;
     this.init();
   }
 
   private init(): void {
-    // Set welcome text
-    const welcomeText = document.getElementById('welcomeText');
-    if (welcomeText) {
-      welcomeText.textContent = `Welcome ${this.userEmail}`;
-    }
-    logger.info(`SuccessRenderer: init - userEmail=${this.userEmail}`);
-
-    // Load Grafana dashboard
+    logger.info(`SuccessRenderer: Initialized for user ${this.userEmail}`);
+    this.setupLogoutButton();
     this.loadGrafana();
   }
 
+  private setupLogoutButton(): void {
+    const logoutButton = document.getElementById("logoutButton");
+    if (logoutButton) {
+      logoutButton.addEventListener("click", () => {
+        logger.info("SuccessRenderer: Logout button clicked");
+        sessionStorage.removeItem("authenticatedUserEmail");
+        window.location.href = "./index.html";
+      });
+    }
+  }
+
   private loadGrafana(): void {
-    const webview = document.getElementById('grafanaWebview') as any;
-    const progressBar = document.getElementById('progressBar');
-    const progressFill = document.getElementById('progressFill');
+    const webview = document.getElementById("grafanaWebview") as any;
+    const progressBar = document.getElementById("progressBar");
 
     if (!webview) {
-      logger.error('SuccessRenderer: grafanaWebview element not found!');
+      logger.error("SuccessRenderer: grafanaWebview element not found!");
       return;
     }
 
-    // Determine theme based on system preference
-    const isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    const theme = isDark ? 'dark' : 'light';
+    const grafanaUrl = `https://public.scurid.com/observer/d/e7592ba6-0d95-4ebf-bfab-5c7140af9a75/all-in-one?orgId=1&theme=dark&kiosk&from=now-1h&to=now&refresh=5s`;
 
-    // Construct Grafana dashboard URL with explicit locale
-    const grafanaUrl = `https://public.scurid.com/observer/d/e7592ba6-0d95-4ebf-bfab-5c7140af9a75/all-in-one?api_key=glsa_Mg7XbXmDELu3q8WglP4WQ6af4soi8Xcb_6116c629&orgId=1&theme=${theme}&kiosk&from=now-1h&to=now&refresh=5s&locale=en-US`;
+    // Set partition for the webview
+    webview.setAttribute("partition", "persist:grafana");
 
-    // Set user agent with locale information
-    webview.setAttribute('useragent', navigator.userAgent);
-
-    // Set webview to use system locale
-    webview.setAttribute('httpreferrer', window.location.href);
-
-    // Set up webview event listeners
-    webview.addEventListener('did-start-loading', () => {
-      logger.info('SuccessRenderer: grafana webview did-start-loading');
+    webview.addEventListener("did-start-loading", () => {
+      logger.info("SuccessRenderer: Grafana webview started loading");
       if (progressBar) {
-        progressBar.classList.remove('hidden');
-        progressBar.classList.add('indeterminate');
-      }
-
-      // Inject locale fix before page loads
-      webview.executeJavaScript(`
-        // Override Intl to prevent locale errors
-        if (typeof Intl !== 'undefined') {
-          const originalDateTimeFormat = Intl.DateTimeFormat;
-          Intl.DateTimeFormat = function(locales, options) {
-            try {
-              return new originalDateTimeFormat(locales || 'en-US', options);
-            } catch (e) {
-              // Fallback to en-US if locale fails
-              return new originalDateTimeFormat('en-US', options);
-            }
-          };
-          Intl.DateTimeFormat.prototype = originalDateTimeFormat.prototype;
-          Intl.DateTimeFormat.supportedLocalesOf = originalDateTimeFormat.supportedLocalesOf;
-        }
-      `).catch((err: any) => {
-        logger.error(`SuccessRenderer: locale injection error: ${String(err)}`);
-      });
-    });
-
-    webview.addEventListener('did-stop-loading', () => {
-      logger.info('SuccessRenderer: grafana webview did-stop-loading');
-      if (progressBar) {
-        progressBar.classList.add('hidden');
-        progressBar.classList.remove('indeterminate');
+        progressBar.classList.remove("hidden");
+        progressBar.classList.add("indeterminate");
       }
     });
 
-    webview.addEventListener('load-commit', (event: any) => {
-      logger.info(`SuccessRenderer: grafana webview load-commit - url: ${event.url}`);
+    webview.addEventListener("did-stop-loading", () => {
+      logger.info("SuccessRenderer: Grafana webview finished loading");
+      if (progressBar) {
+        progressBar.classList.add("hidden");
+        progressBar.classList.remove("indeterminate");
+      }
     });
 
-    webview.addEventListener('did-fail-load', (event: any) => {
-      logger.error(`SuccessRenderer: grafana webview did-fail-load - errorCode: ${event.errorCode}, errorDescription: ${event.errorDescription}, url: ${event.validatedURL}`);
+    webview.addEventListener("did-fail-load", (event: any) => {
+      logger.error(
+        `SuccessRenderer: Grafana webview failed to load: ${event.errorDescription} (code: ${event.errorCode})`,
+      );
     });
 
-    webview.addEventListener('console-message', (event: any) => {
-      logger.info(`SuccessRenderer: grafana webview console - ${event.message}`);
+    webview.addEventListener("console-message", (e: any) => {
+      logger.info(
+        `SuccessRenderer: Grafana webview console message: ${e.message} (line: ${e.line})`,
+      );
     });
 
-    webview.addEventListener('did-finish-load', () => {
-      logger.info('SuccessRenderer: grafana webview did-finish-load');
-    });
-
-    // Wait for webview to be ready before setting src
     const loadUrl = () => {
-      logger.info(`SuccessRenderer: setting webview src to: ${grafanaUrl}`);
+      logger.info(`SuccessRenderer: Loading Grafana URL: ${grafanaUrl}`);
       webview.src = grafanaUrl;
     };
 
-    // Check if webview is already ready
     if (webview.partition) {
       loadUrl();
     } else {
-      // Wait for dom-ready event
-      webview.addEventListener('dom-ready', loadUrl, { once: true });
+      webview.addEventListener("dom-ready", loadUrl, { once: true });
     }
-  }
-
-  logout(): void {
-    logger.info('SuccessRenderer: logout - clearing session and navigating to index');
-    // Clear session storage
-    sessionStorage.removeItem('userEmail');
-
-    // Navigate back to home page
-    window.location.href = './index.html';
   }
 }
 
-// Initialize success renderer when DOM is ready
-document.addEventListener('DOMContentLoaded', () => {
-  const successRenderer = new SuccessRenderer();
+// Initialize the renderer when the DOM is ready
+logger.info(
+  "SuccessRenderer: Script loaded, retrieving user email from sessionStorage",
+);
+const userEmail = sessionStorage.getItem("authenticatedUserEmail");
+
+if (!userEmail) {
+  logger.error(
+    "SuccessRenderer: No authenticated user email found in sessionStorage, redirecting to index",
+  );
+  window.location.href = "./index.html";
+} else {
+  logger.info(
+    `SuccessRenderer: Creating SuccessRenderer for user: ${userEmail}`,
+  );
+  const successRenderer = new SuccessRenderer(userEmail);
   (window as any).successRenderer = successRenderer;
-});
+}

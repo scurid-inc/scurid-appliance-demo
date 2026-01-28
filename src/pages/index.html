@@ -1,369 +1,401 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scurid Appliance Demo</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scurid Appliance</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+      :root {
+        --primary: #007bff;
+        --bg: #f0f2f5;
+        --text: #1c1e21;
+        --subtext: #65676b;
+        --white: #ffffff;
+        --border-radius: 12px;
+        --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: #333;
-            overflow: hidden;
-            height: 100vh;
-        }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
 
-        .app-container {
-            display: flex;
-            flex-direction: column;
-            height: 100vh;
-            background: #ffffff;
-        }
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
 
-        .app-bar {
-            background: linear-gradient(135deg, #1565C0 0%, #0D47A1 100%);
-            color: white;
-            padding: 24px 32px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
+      /* Consistent Top Navigation */
+      .top-nav {
+        background: var(--white);
+        padding: 0.75rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        z-index: 100;
+        flex-shrink: 0;
+      }
 
-        .app-title {
-            font-size: 56px;
-            font-weight: 900;
-            letter-spacing: 4px;
-            font-family: monospace;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-        }
+      .nav-logo {
+        font-weight: 700;
+        color: var(--primary);
+        font-size: 1.25rem;
+      }
 
-        .content {
-            flex: 1;
-            padding: 32px;
-            overflow-y: auto;
-            background: linear-gradient(to bottom, #f5f7fa 0%, #c3cfe2 100%);
-        }
+      .nav-actions button {
+        background: transparent;
+        border: 1.5px solid var(--primary);
+        color: var(--primary);
+        padding: 6px 18px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.2s;
+        font-size: 0.9rem;
+      }
 
-        .loading-container,
-        .error-container,
-        .empty-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100%;
-            text-align: center;
-        }
+      .nav-actions button:hover {
+        background: var(--primary);
+        color: white;
+      }
 
-        .spinner {
-            border: 8px solid #f3f3f3;
-            border-top: 8px solid #1565C0;
-            border-radius: 50%;
-            width: 80px;
-            height: 80px;
-            animation: spin 1s linear infinite;
-        }
+      /* Main Content Area */
+      .main-content {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+        overflow-y: auto;
+      }
 
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
+      .content-card {
+        background: var(--white);
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow);
+        padding: 2.5rem;
+        width: 100%;
+        max-width: 500px;
+        max-height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
 
-        .error-card,
-        .empty-card {
-            background: white;
-            border-radius: 16px;
-            padding: 48px;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
-            max-width: 600px;
-            margin: 0 auto;
-        }
+      .content-title {
+        font-size: 1.75rem;
+        color: var(--text);
+        font-weight: 600;
+        margin-bottom: 2rem;
+        text-align: center;
+      }
 
-        .error-icon,
-        .empty-icon {
-            font-size: 80px;
-            margin-bottom: 24px;
-        }
+      /* Users Grid - Scrollable area */
+      .users-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        overflow-y: auto;
+        padding: 4px;
+        flex-grow: 1;
+      }
 
-        .error-icon {
-            color: #d32f2f;
-        }
+      /* User Button Card Styling */
+      .user-card {
+        background: var(--white);
+        border: 2px solid #e0e0e0;
+        border-radius: var(--border-radius);
+        padding: 1.25rem;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        position: relative;
+      }
 
-        .empty-icon {
-            color: #9e9e9e;
-        }
+      .user-card:hover {
+        border-color: var(--primary);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0, 123, 255, 0.15);
+      }
 
-        .error-title,
-        .empty-title {
-            font-size: 28px;
-            font-weight: bold;
-            margin-bottom: 16px;
-        }
+      .user-avatar {
+        width: 48px;
+        height: 48px;
+        background: var(--primary);
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 1.3rem;
+        margin-right: 1rem;
+        flex-shrink: 0;
+      }
 
-        .error-message,
-        .empty-message {
-            font-size: 18px;
-            color: #666;
-            margin-bottom: 32px;
-            white-space: pre-line;
-        }
+      .user-info {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        overflow: hidden;
+      }
 
-        .btn {
-            background: linear-gradient(135deg, #1565C0 0%, #0D47A1 100%);
-            color: white;
-            border: none;
-            padding: 16px 32px;
-            font-size: 16px;
-            font-weight: 600;
-            border-radius: 8px;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 12px rgba(21, 101, 192, 0.3);
-        }
+      .user-email {
+        font-weight: 600;
+        color: var(--text);
+        font-size: 1.05rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
 
-        .btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(21, 101, 192, 0.4);
-        }
+      /* Full Page Loading Overlay */
+      .loading-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.7);
+        z-index: 9999;
+        justify-content: center;
+        align-items: center;
+        backdrop-filter: blur(4px);
+      }
 
-        .btn:active {
-            transform: translateY(0);
-        }
+      .loading-overlay.active {
+        display: flex;
+      }
 
-        .users-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
-            gap: 24px;
-            padding: 16px;
-        }
+      .loading-content {
+        text-align: center;
+        color: white;
+      }
 
-        .user-card {
-            background: white;
-            border-radius: 16px;
-            padding: 32px;
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
-            cursor: pointer;
-            transition: all 0.3s ease;
-            border: 2px solid transparent;
-        }
+      .loading-spinner {
+        border: 5px solid rgba(255, 255, 255, 0.3);
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        border-left-color: white;
+        animation: spin 1s linear infinite;
+        margin: 0 auto 1.5rem;
+      }
 
-        .user-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
-            border-color: #1565C0;
-        }
+      .loading-text {
+        font-size: 1.1rem;
+        font-weight: 500;
+      }
 
-        .user-avatar {
-            width: 80px;
-            height: 80px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 36px;
-            color: white;
-            font-weight: bold;
-            margin: 0 auto 16px;
+      @keyframes spin {
+        100% {
+          transform: rotate(360deg);
         }
+      }
 
-        .user-email {
-            font-size: 20px;
-            font-weight: 600;
-            color: #333;
-            text-align: center;
-            margin-bottom: 8px;
-        }
+      /* Loading & UI States */
+      .spinner {
+        border: 4px solid rgba(0, 0, 0, 0.1);
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        border-left-color: var(--primary);
+        animation: spin 1s linear infinite;
+        margin: 0 auto 1rem;
+      }
 
-        .user-session {
-            font-size: 14px;
-            color: #999;
-            text-align: center;
-            font-family: monospace;
-        }
+      .state-container {
+        text-align: center;
+        padding: 2rem 0;
+      }
 
-        .modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.7);
-            z-index: 1000;
-            align-items: center;
-            justify-content: center;
-        }
+      .state-container h2 {
+        margin-bottom: 1rem;
+        color: var(--text);
+      }
 
-        .modal.active {
-            display: flex;
-        }
+      .state-container p {
+        color: var(--subtext);
+        margin-bottom: 1.5rem;
+      }
 
-        .modal-content {
-            background: white;
-            border-radius: 16px;
-            padding: 32px;
-            max-width: 500px;
-            text-align: center;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-        }
+      button.retry-btn {
+        background-color: var(--primary);
+        color: white;
+        border: none;
+        padding: 12px 28px;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: all 0.2s;
+      }
 
-        .modal-spinner {
-            border: 6px solid #f3f3f3;
-            border-top: 6px solid #1565C0;
-            border-radius: 50%;
-            width: 60px;
-            height: 60px;
-            animation: spin 1s linear infinite;
-            margin: 0 auto 16px;
-        }
+      button.retry-btn:hover {
+        background-color: #0056b3;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+      }
 
-        .modal-text {
-            font-size: 18px;
-            color: #333;
-        }
+      /* Modal Styling */
+      .modal {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.75);
+        z-index: 1000;
+        justify-content: center;
+        align-items: center;
+        backdrop-filter: blur(4px);
+      }
 
-        .webview-modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.9);
-            z-index: 2000;
-        }
+      .modal.active {
+        display: flex;
+      }
 
-        .webview-modal.active {
-            display: flex;
-            flex-direction: column;
-        }
+      .webview-window {
+        width: 90%;
+        height: 85%;
+        display: flex;
+        flex-direction: column;
+        background: white;
+        border-radius: var(--border-radius);
+        overflow: hidden;
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+      }
 
-        .webview-header {
-            background: #1565C0;
-            color: white;
-            padding: 16px 24px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+      .webview-header {
+        background: var(--white);
+        padding: 1rem 1.5rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #eee;
+      }
 
-        .webview-title {
-            font-size: 20px;
-            font-weight: 600;
-        }
+      .webview-header h2 {
+        margin: 0;
+        font-size: 1.2rem;
+        color: var(--text);
+      }
 
-        .webview-close {
-            background: rgba(255, 255, 255, 0.2);
-            border: none;
-            color: white;
-            padding: 8px 16px;
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 16px;
-        }
+      .webview-header button {
+        background: #e9ecef;
+        color: #495057;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: all 0.2s;
+      }
 
-        .webview-close:hover {
-            background: rgba(255, 255, 255, 0.3);
-        }
+      .webview-header button:hover {
+        background: #dee2e6;
+      }
 
-        .webview-container {
-            flex: 1;
-            background: white;
-        }
+      .webview-container {
+        flex: 1;
+        position: relative;
+      }
 
-        webview {
-            width: 100%;
-            height: 100%;
-        }
+      webview {
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
 
-        .hidden {
-            display: none !important;
-        }
+      .hidden {
+        display: none !important;
+      }
     </style>
-</head>
-<body>
-    <div class="app-container">
-        <div class="app-bar">
-            <h1 class="app-title">SCURID APPLIANCE</h1>
-        </div>
-
-        <div class="content">
-            <!-- Loading State -->
-            <div id="loadingState" class="loading-container">
-                <div class="spinner"></div>
-            </div>
-
-            <!-- Error State -->
-            <div id="errorState" class="error-container hidden">
-                <div class="error-card">
-                    <div class="error-icon">⚠️</div>
-                    <h2 class="error-title">Connection Error</h2>
-                    <p id="errorMessage" class="error-message"></p>
-                    <button class="btn" onclick="if(window.reloadUsers) window.reloadUsers(); else if(window.renderer) window.renderer.loadUsers();">
-                        <span aria-hidden="true" style="display:inline-flex;align-items:center;">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">
-                                <path d="M21 12a9 9 0 10-9 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                                <path d="M21 3v6h-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            </svg>
-                        </span>
-                        <span>Retry Connection</span>
-                    </button>
-                </div>
-            </div>
-
-            <!-- Empty State -->
-            <div id="emptyState" class="empty-container hidden">
-                <div class="empty-card">
-                    <div class="empty-icon">👥</div>
-                    <h2 class="empty-title">No Users Found</h2>
-                    <p class="empty-message">No device users are currently available.</p>
-                    <button class="btn" onclick="if(window.reloadUsers) window.reloadUsers(); else if(window.renderer) window.renderer.loadUsers();">
-                        <span aria-hidden="true" style="display:inline-flex;align-items:center;">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">
-                                <path d="M21 12a9 9 0 10-9 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                                <path d="M21 3v6h-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            </svg>
-                        </span>
-                        <span>Refresh</span>
-                    </button>
-                </div>
-            </div>
-
-            <!-- Users Grid -->
-            <div id="usersGrid" class="users-grid hidden"></div>
-        </div>
+  </head>
+  <body>
+    <!-- Consistent Top Navigation -->
+    <div class="top-nav">
+      <div class="nav-logo">Scurid Appliance</div>
+      <div class="nav-actions">
+        <button onclick="window.renderer.loadUsers()">Refresh</button>
+      </div>
     </div>
 
-    <!-- Loading Modal -->
-    <div id="loadingModal" class="modal">
-        <div class="modal-content">
-            <div class="modal-spinner"></div>
-            <p id="loadingModalText" class="modal-text">Loading...</p>
+    <!-- Main Content -->
+    <div class="main-content">
+      <div class="content-card">
+        <h1 class="content-title">Select User</h1>
+
+        <div id="loadingState">
+          <div class="state-container">
+            <div class="spinner"></div>
+            <p>Connecting to secure node...</p>
+          </div>
         </div>
+
+        <div id="errorState" class="hidden">
+          <div class="state-container">
+            <h2 style="color: #dc3545">Connection Error</h2>
+            <p id="errorMessage"></p>
+            <button class="retry-btn" onclick="window.renderer.loadUsers()">
+              Retry Connection
+            </button>
+          </div>
+        </div>
+
+        <div id="emptyState" class="hidden">
+          <div class="state-container">
+            <h2>No Users Found</h2>
+            <p>No active sessions detected on the edge agent.</p>
+            <button class="retry-btn" onclick="window.renderer.loadUsers()">
+              Refresh
+            </button>
+          </div>
+        </div>
+
+        <div id="usersGrid" class="users-grid hidden"></div>
+      </div>
     </div>
 
-    <!-- WebView Modal -->
-    <div id="webviewModal" class="webview-modal">
+    <!-- Full Page Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+      <div class="loading-content">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">Initiating authentication...</div>
+      </div>
+    </div>
+
+    <!-- Biometric Authentication Modal -->
+    <div id="webviewModal" class="modal">
+      <div class="webview-window">
         <div class="webview-header">
-            <h2 id="webviewTitle" class="webview-title">Biometric Authentication</h2>
-            <button class="webview-close" onclick="window.renderer.closeWebView()">Close</button>
+          <h2 id="webviewTitle">Biometric Authentication</h2>
+          <button onclick="window.renderer.closeWebView()">Close</button>
         </div>
         <div class="webview-container">
-            <webview id="webview" src="about:blank"></webview>
+          <webview id="webview" src="about:blank" allowpopups></webview>
         </div>
+      </div>
     </div>
 
-    <script>try { require('../renderer.js'); } catch (e) { console.error('Failed to require renderer:', e); }</script>
-</body>
+    <script>
+      try {
+        require("../renderer.js");
+      } catch (e) {
+        console.error("Failed to require renderer:", e);
+      }
+    </script>
+  </body>
 </html>
