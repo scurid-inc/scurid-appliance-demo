@@ -64,6 +64,15 @@ Create distributable packages (AppImage and .deb):
 npm run dist
 ```
 
+Create distributable packages specifically for linux x86_64 computers
+```bash
+npm run dist -- --linux --x64
+```
+
+REMEMBER to set these in package.json:
+    "start": "npm run build && electron . --no-sandbox",
+    "start:skip-auth": "npm run build && SKIP_AUTH=true electron . --no-sandbox",
+
 The built packages will be available in the `release/` directory:
 - `Scurid Appliance Demo-1.0.0.AppImage` - Portable application image
 - `scurid-appliance-demo_1.0.0_amd64.deb` - Debian package

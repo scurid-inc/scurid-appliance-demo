@@ -12,7 +12,7 @@
     "build": "tsc",
     "watch": "tsc -w",
     "start": "npm run build && electron .",
-    "start:skip-auth": "npm run build && SKIP_AUTH=true electron .",
+    "start:skip-auth": "npm run build && SKIP_AUTH=true electron . --no-sandbox",
     "dev": "concurrently \"npm run watch\" \"wait-on dist/main.js && electron .\"",
     "dev:skip-auth": "concurrently \"npm run watch\" \"wait-on dist/main.js && SKIP_AUTH=true electron .\"",
     "postbuild": "rm -rf dist/pages dist/proto && mkdir -p dist && cp -r src/pages dist/pages || true && cp -r src/proto dist/proto || true",
@@ -32,7 +32,7 @@
   "devDependencies": {
     "@types/node": "^20.10.0",
     "concurrently": "^8.2.2",
-    "electron": "^28.0.0",
+    "electron": "^28.3.3",
     "electron-builder": "^26.0.12",
     "grpc_tools_node_protoc_ts": "^5.3.3",
     "grpc-tools": "^1.12.4",
